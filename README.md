@@ -1,3 +1,3 @@
 # system-informer-11
-Task Manager made by Gemini..... Took ALOT of time
-NOTE: You need Python to run it!
+Task Manager, but better.
+NOTE: We also update the app! Don't forget that man! OK?
