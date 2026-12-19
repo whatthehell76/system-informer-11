@@ -9,7 +9,7 @@ NOTE: We also update the app! Don't forget that man! OK?
 * **Open Source:** Feel free to inspect the source code in this repository and compile it yourself if you prefer! Don't argue with me! Argue with VirusTotal!
 
 ### Note: 
-If you want to compile the app, then you would need the latest version of python to edit it. You would also need CustomTinker to even let the app launch.
+If you want to compile the app, then you would need the latest version of python to edit it. You would also need CustomTkinter to even let the app launch.
 
 Anyways, Bye!
 
