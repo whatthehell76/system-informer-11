@@ -1,0 +1,4316 @@
+   0           RESUME                   0
+
+   1           LOAD_CONST               0 (0)
+               LOAD_CONST               1 (None)
+               IMPORT_NAME              0 (os)
+               STORE_NAME               0 (os)
+
+   2           LOAD_CONST               0 (0)
+               LOAD_CONST               1 (None)
+               IMPORT_NAME              1 (sys)
+               STORE_NAME               1 (sys)
+
+   3           LOAD_CONST               0 (0)
+               LOAD_CONST               1 (None)
+               IMPORT_NAME              2 (glob)
+               STORE_NAME               2 (glob)
+
+   4           LOAD_CONST               0 (0)
+               LOAD_CONST               1 (None)
+               IMPORT_NAME              3 (time)
+               STORE_NAME               3 (time)
+
+   5           LOAD_CONST               0 (0)
+               LOAD_CONST               1 (None)
+               IMPORT_NAME              4 (winreg)
+               STORE_NAME               4 (winreg)
+
+   6           LOAD_CONST               0 (0)
+               LOAD_CONST               1 (None)
+               IMPORT_NAME              5 (subprocess)
+               STORE_NAME               5 (subprocess)
+
+   7           LOAD_CONST               0 (0)
+               LOAD_CONST               1 (None)
+               IMPORT_NAME              6 (ctypes)
+               STORE_NAME               6 (ctypes)
+
+   8           LOAD_CONST               0 (0)
+               LOAD_CONST               2 (('wintypes',))
+               IMPORT_NAME              6 (ctypes)
+               IMPORT_FROM              7 (wintypes)
+               STORE_NAME               7 (wintypes)
+               POP_TOP
+
+   9           LOAD_CONST               0 (0)
+               LOAD_CONST               1 (None)
+               IMPORT_NAME              8 (customtkinter)
+               STORE_NAME               9 (ctk)
+
+  10           LOAD_CONST               0 (0)
+               LOAD_CONST               1 (None)
+               IMPORT_NAME             10 (psutil)
+               STORE_NAME              10 (psutil)
+
+  11           LOAD_CONST               0 (0)
+               LOAD_CONST               3 (('messagebox',))
+               IMPORT_NAME             11 (tkinter)
+               IMPORT_FROM             12 (messagebox)
+               STORE_NAME              12 (messagebox)
+               POP_TOP
+
+  13           NOP
+
+  14   L1:     LOAD_CONST               0 (0)
+               LOAD_CONST               4 (('Image', 'ImageDraw'))
+               IMPORT_NAME             13 (PIL)
+               IMPORT_FROM             14 (Image)
+               STORE_NAME              14 (Image)
+               IMPORT_FROM             15 (ImageDraw)
+               STORE_NAME              15 (ImageDraw)
+               POP_TOP
+
+  15           LOAD_CONST               5 (True)
+               STORE_NAME              16 (HAS_PIL)
+
+  20   L2:     LOAD_CONST               7 (<code object is_admin at 0x000001A661106330, file "system_monitor.py", line 20>)
+               MAKE_FUNCTION
+               STORE_NAME              18 (is_admin)
+
+  26           LOAD_CONST               8 (<code object enable_debug_privilege at 0x000001A661200BC0, file "system_monitor.py", line 26>)
+               MAKE_FUNCTION
+               STORE_NAME              19 (enable_debug_privilege)
+
+  63           LOAD_CONST               9 (<code object force_kill_pid at 0x000001A660E3AE30, file "system_monitor.py", line 63>)
+               MAKE_FUNCTION
+               STORE_NAME              20 (force_kill_pid)
+
+  77           LOAD_CONST              10 (<code object get_user_ms_email_and_pic at 0x000001A661213C90, file "system_monitor.py", line 77>)
+               MAKE_FUNCTION
+               STORE_NAME              21 (get_user_ms_email_and_pic)
+
+ 157           LOAD_CONST              29 (((48, 48),))
+               LOAD_CONST              11 (<code object create_circular_avatar at 0x000001A661204170, file "system_monitor.py", line 157>)
+               MAKE_FUNCTION
+               SET_FUNCTION_ATTRIBUTE   1 (defaults)
+               STORE_NAME              22 (create_circular_avatar)
+
+ 175           LOAD_CONST              12 (<code object get_active_sessions at 0x000001A661214750, file "system_monitor.py", line 175>)
+               MAKE_FUNCTION
+               STORE_NAME              23 (get_active_sessions)
+
+ 220           LOAD_CONST              13 (<code object get_temperatures at 0x000001A6612246B0, file "system_monitor.py", line 220>)
+               MAKE_FUNCTION
+               STORE_NAME              24 (get_temperatures)
+
+ 253           LOAD_CONST              14 ('#1C1C1C')
+               STORE_NAME              25 (WIN11_BG)
+
+ 254           LOAD_CONST              15 ('#202020')
+               STORE_NAME              26 (WIN11_SIDEBAR)
+
+ 255           LOAD_CONST              16 ('#2B2B2B')
+               STORE_NAME              27 (WIN11_CARD)
+
+ 256           LOAD_CONST              17 ('#383838')
+               STORE_NAME              28 (WIN11_CARD_BORDER)
+
+ 257           LOAD_CONST              18 ('#0078D4')
+               STORE_NAME              29 (WIN11_ACCENT)
+
+ 258           LOAD_CONST              19 ('#1984D8')
+               STORE_NAME              30 (WIN11_ACCENT_HOVER)
+
+ 259           LOAD_CONST              20 ('#F3F3F3')
+               STORE_NAME              31 (WIN11_TEXT)
+
+ 260           LOAD_CONST              21 ('#A0A0A0')
+               STORE_NAME              32 (WIN11_SUBTEXT)
+
+ 262           LOAD_NAME                9 (ctk)
+               LOAD_ATTR               66 (set_appearance_mode)
+               PUSH_NULL
+               LOAD_CONST              22 ('Dark')
+               CALL                     1
+               POP_TOP
+
+ 264           LOAD_BUILD_CLASS
+               PUSH_NULL
+               LOAD_CONST              23 (<code object Win11TaskManager at 0x000001A661150160, file "system_monitor.py", line 264>)
+               MAKE_FUNCTION
+               LOAD_CONST              24 ('Win11TaskManager')
+               LOAD_NAME                9 (ctk)
+               LOAD_ATTR               68 (CTk)
+               CALL                     3
+               STORE_NAME              35 (Win11TaskManager)
+
+ 613           LOAD_NAME               36 (__name__)
+               LOAD_CONST              25 ('__main__')
+               COMPARE_OP              88 (bool(==))
+               POP_JUMP_IF_FALSE      118 (to L4)
+
+ 614           LOAD_NAME               18 (is_admin)
+               PUSH_NULL
+               CALL                     0
+               TO_BOOL
+               POP_JUMP_IF_TRUE        74 (to L3)
+
+ 615           LOAD_NAME                6 (ctypes)
+               LOAD_ATTR               74 (windll)
+               LOAD_ATTR               76 (shell32)
+               LOAD_ATTR               79 (ShellExecuteW + NULL|self)
+               LOAD_CONST               1 (None)
+               LOAD_CONST              26 ('runas')
+               LOAD_NAME                1 (sys)
+               LOAD_ATTR               80 (executable)
+               LOAD_CONST              27 ('"')
+               LOAD_NAME               41 (__file__)
+               FORMAT_SIMPLE
+               LOAD_CONST              27 ('"')
+               BUILD_STRING             3
+               LOAD_CONST               1 (None)
+               LOAD_CONST              28 (1)
+               CALL                     6
+               POP_TOP
+
+ 616           LOAD_NAME                1 (sys)
+               LOAD_ATTR               84 (exit)
+               PUSH_NULL
+               LOAD_CONST               0 (0)
+               CALL                     1
+               POP_TOP
+
+ 618   L3:     LOAD_NAME               19 (enable_debug_privilege)
+               PUSH_NULL
+               CALL                     0
+               STORE_NAME              43 (debug_ok)
+
+ 619           LOAD_NAME               35 (Win11TaskManager)
+               PUSH_NULL
+               LOAD_NAME               43 (debug_ok)
+               CALL                     1
+               STORE_NAME              44 (app)
+
+ 620           LOAD_NAME               44 (app)
+               LOAD_ATTR               91 (mainloop + NULL|self)
+               CALL                     0
+               POP_TOP
+               RETURN_CONST             1 (None)
+
+ 613   L4:     RETURN_CONST             1 (None)
+
+  --   L5:     PUSH_EXC_INFO
+
+  16           LOAD_NAME               17 (ImportError)
+               CHECK_EXC_MATCH
+               POP_JUMP_IF_FALSE        5 (to L7)
+               POP_TOP
+
+  17           LOAD_CONST               6 (False)
+               STORE_NAME              16 (HAS_PIL)
+       L6:     POP_EXCEPT
+               JUMP_BACKWARD_NO_INTERRUPT 213 (to L2)
+
+  16   L7:     RERAISE                  0
+
+  --   L8:     COPY                     3
+               POP_EXCEPT
+               RERAISE                  1
+ExceptionTable:
+  L1 to L2 -> L5 [0]
+  L5 to L6 -> L8 [1] lasti
+  L7 to L8 -> L8 [1] lasti
+
+Disassembly of <code object is_admin at 0x000001A661106330, file "system_monitor.py", line 20>:
+  20           RESUME                   0
+
+  21           NOP
+
+  22   L1:     LOAD_GLOBAL              0 (ctypes)
+               LOAD_ATTR                2 (windll)
+               LOAD_ATTR                4 (shell32)
+               LOAD_ATTR                7 (IsUserAnAdmin + NULL|self)
+               CALL                     0
+       L2:     RETURN_VALUE
+
+  --   L3:     PUSH_EXC_INFO
+
+  23           LOAD_GLOBAL              8 (Exception)
+               CHECK_EXC_MATCH
+               POP_JUMP_IF_FALSE        3 (to L5)
+               POP_TOP
+
+  24   L4:     POP_EXCEPT
+               RETURN_CONST             1 (False)
+
+  23   L5:     RERAISE                  0
+
+  --   L6:     COPY                     3
+               POP_EXCEPT
+               RERAISE                  1
+ExceptionTable:
+  L1 to L2 -> L3 [0]
+  L3 to L4 -> L6 [1] lasti
+  L5 to L6 -> L6 [1] lasti
+
+Disassembly of <code object enable_debug_privilege at 0x000001A661200BC0, file "system_monitor.py", line 26>:
+  --            MAKE_CELL               10 (LUID)
+                MAKE_CELL               11 (LUID_AND_ATTRIBUTES)
+
+  26            RESUME                   0
+
+  27            NOP
+
+  28    L1:     LOAD_GLOBAL              0 (ctypes)
+                LOAD_ATTR                2 (windll)
+                LOAD_ATTR                4 (advapi32)
+                STORE_FAST               0 (advapi32)
+
+  29            LOAD_GLOBAL              0 (ctypes)
+                LOAD_ATTR                2 (windll)
+                LOAD_ATTR                6 (kernel32)
+                STORE_FAST               1 (kernel32)
+
+  30            LOAD_CONST               1 (32)
+                STORE_FAST               2 (TOKEN_ADJUST_PRIVILEGES)
+
+  31            LOAD_CONST               2 (8)
+                STORE_FAST               3 (TOKEN_QUERY)
+
+  32            LOAD_CONST               3 (2)
+                STORE_FAST               4 (SE_PRIVILEGE_ENABLED)
+
+  34            LOAD_BUILD_CLASS
+                PUSH_NULL
+                LOAD_CONST               4 (<code object LUID at 0x000001A6611128B0, file "system_monitor.py", line 34>)
+                MAKE_FUNCTION
+                LOAD_CONST               5 ('LUID')
+                LOAD_GLOBAL              0 (ctypes)
+                LOAD_ATTR                8 (Structure)
+                CALL                     3
+                STORE_DEREF             10 (LUID)
+
+  37            LOAD_BUILD_CLASS
+                PUSH_NULL
+                LOAD_FAST               10 (LUID)
+                BUILD_TUPLE              1
+                LOAD_CONST               6 (<code object LUID_AND_ATTRIBUTES at 0x000001A6610FE340, file "system_monitor.py", line 37>)
+                MAKE_FUNCTION
+                SET_FUNCTION_ATTRIBUTE   8 (closure)
+                LOAD_CONST               7 ('LUID_AND_ATTRIBUTES')
+                LOAD_GLOBAL              0 (ctypes)
+                LOAD_ATTR                8 (Structure)
+                CALL                     3
+                STORE_DEREF             11 (LUID_AND_ATTRIBUTES)
+
+  40            LOAD_BUILD_CLASS
+                PUSH_NULL
+                LOAD_FAST               11 (LUID_AND_ATTRIBUTES)
+                BUILD_TUPLE              1
+                LOAD_CONST               8 (<code object TOKEN_PRIVILEGES at 0x000001A6610FD790, file "system_monitor.py", line 40>)
+                MAKE_FUNCTION
+                SET_FUNCTION_ATTRIBUTE   8 (closure)
+                LOAD_CONST               9 ('TOKEN_PRIVILEGES')
+                LOAD_GLOBAL              0 (ctypes)
+                LOAD_ATTR                8 (Structure)
+                CALL                     3
+                STORE_FAST               5 (TOKEN_PRIVILEGES)
+
+  43            LOAD_GLOBAL             10 (wintypes)
+                LOAD_ATTR               12 (HANDLE)
+                PUSH_NULL
+                CALL                     0
+                STORE_FAST               6 (hToken)
+
+  44            LOAD_FAST                0 (advapi32)
+                LOAD_ATTR               15 (OpenProcessToken + NULL|self)
+                LOAD_FAST                1 (kernel32)
+                LOAD_ATTR               17 (GetCurrentProcess + NULL|self)
+                CALL                     0
+                LOAD_FAST_LOAD_FAST     35 (TOKEN_ADJUST_PRIVILEGES, TOKEN_QUERY)
+                BINARY_OP                7 (|)
+                LOAD_GLOBAL              0 (ctypes)
+                LOAD_ATTR               18 (byref)
+                PUSH_NULL
+                LOAD_FAST                6 (hToken)
+                CALL                     1
+                CALL                     3
+                TO_BOOL
+                POP_JUMP_IF_TRUE         1 (to L3)
+
+  45    L2:     RETURN_CONST            10 (False)
+
+  47    L3:     LOAD_DEREF              10 (LUID)
+                PUSH_NULL
+                CALL                     0
+                STORE_FAST               7 (luid)
+
+  48            LOAD_FAST                0 (advapi32)
+                LOAD_ATTR               21 (LookupPrivilegeValueW + NULL|self)
+                LOAD_CONST               0 (None)
+                LOAD_CONST              11 ('SeDebugPrivilege')
+                LOAD_GLOBAL              0 (ctypes)
+                LOAD_ATTR               18 (byref)
+                PUSH_NULL
+                LOAD_FAST                7 (luid)
+                CALL                     1
+                CALL                     3
+                TO_BOOL
+                POP_JUMP_IF_TRUE        18 (to L5)
+
+  49            LOAD_FAST                1 (kernel32)
+                LOAD_ATTR               23 (CloseHandle + NULL|self)
+                LOAD_FAST                6 (hToken)
+                CALL                     1
+                POP_TOP
+
+  50    L4:     RETURN_CONST            10 (False)
+
+  52    L5:     LOAD_FAST                5 (TOKEN_PRIVILEGES)
+                PUSH_NULL
+                CALL                     0
+                STORE_FAST               8 (tp)
+
+  53            LOAD_CONST              12 (1)
+                LOAD_FAST                8 (tp)
+                STORE_ATTR              12 (PrivilegeCount)
+
+  54            LOAD_FAST_LOAD_FAST    120 (luid, tp)
+                LOAD_ATTR               26 (Privileges)
+                LOAD_CONST              13 (0)
+                BINARY_SUBSCR
+                STORE_ATTR              14 (Luid)
+
+  55            LOAD_FAST_LOAD_FAST     72 (SE_PRIVILEGE_ENABLED, tp)
+                LOAD_ATTR               26 (Privileges)
+                LOAD_CONST              13 (0)
+                BINARY_SUBSCR
+                STORE_ATTR              15 (Attributes)
+
+  57            LOAD_FAST                0 (advapi32)
+                LOAD_ATTR               33 (AdjustTokenPrivileges + NULL|self)
+                LOAD_FAST                6 (hToken)
+                LOAD_CONST              10 (False)
+                LOAD_GLOBAL              0 (ctypes)
+                LOAD_ATTR               18 (byref)
+                PUSH_NULL
+                LOAD_FAST                8 (tp)
+                CALL                     1
+                LOAD_GLOBAL              0 (ctypes)
+                LOAD_ATTR               34 (sizeof)
+                PUSH_NULL
+                LOAD_FAST                8 (tp)
+                CALL                     1
+                LOAD_CONST               0 (None)
+                LOAD_CONST               0 (None)
+                CALL                     6
+                STORE_FAST               9 (result)
+
+  58            LOAD_FAST                1 (kernel32)
+                LOAD_ATTR               23 (CloseHandle + NULL|self)
+                LOAD_FAST                6 (hToken)
+                CALL                     1
+                POP_TOP
+
+  59            LOAD_GLOBAL             37 (bool + NULL)
+                LOAD_FAST                9 (result)
+                CALL                     1
+        L6:     RETURN_VALUE
+
+  --    L7:     PUSH_EXC_INFO
+
+  60            LOAD_GLOBAL             38 (Exception)
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE        3 (to L9)
+                POP_TOP
+
+  61    L8:     POP_EXCEPT
+                RETURN_CONST            10 (False)
+
+  60    L9:     RERAISE                  0
+
+  --   L10:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+ExceptionTable:
+  L1 to L2 -> L7 [0]
+  L3 to L4 -> L7 [0]
+  L5 to L6 -> L7 [0]
+  L7 to L8 -> L10 [1] lasti
+  L9 to L10 -> L10 [1] lasti
+
+Disassembly of <code object LUID at 0x000001A6611128B0, file "system_monitor.py", line 34>:
+ 34           RESUME                   0
+              LOAD_NAME                0 (__name__)
+              STORE_NAME               1 (__module__)
+              LOAD_CONST               0 ('enable_debug_privilege.<locals>.LUID')
+              STORE_NAME               2 (__qualname__)
+              LOAD_CONST               1 (34)
+              STORE_NAME               3 (__firstlineno__)
+
+ 35           LOAD_CONST               2 ('LowPart')
+              LOAD_NAME                4 (wintypes)
+              LOAD_ATTR               10 (DWORD)
+              BUILD_TUPLE              2
+              LOAD_CONST               3 ('HighPart')
+              LOAD_NAME                4 (wintypes)
+              LOAD_ATTR               12 (LONG)
+              BUILD_TUPLE              2
+              BUILD_LIST               2
+              STORE_NAME               7 (_fields_)
+              LOAD_CONST               4 (())
+              STORE_NAME               8 (__static_attributes__)
+              RETURN_CONST             5 (None)
+
+Disassembly of <code object LUID_AND_ATTRIBUTES at 0x000001A6610FE340, file "system_monitor.py", line 37>:
+  --           COPY_FREE_VARS           1
+
+  37           RESUME                   0
+               LOAD_NAME                0 (__name__)
+               STORE_NAME               1 (__module__)
+               LOAD_CONST               0 ('enable_debug_privilege.<locals>.LUID_AND_ATTRIBUTES')
+               STORE_NAME               2 (__qualname__)
+               LOAD_CONST               1 (37)
+               STORE_NAME               3 (__firstlineno__)
+
+  38           LOAD_CONST               2 ('Luid')
+               LOAD_LOCALS
+               LOAD_FROM_DICT_OR_DEREF  0 (LUID)
+               BUILD_TUPLE              2
+               LOAD_CONST               3 ('Attributes')
+               LOAD_NAME                4 (wintypes)
+               LOAD_ATTR               10 (DWORD)
+               BUILD_TUPLE              2
+               BUILD_LIST               2
+               STORE_NAME               6 (_fields_)
+               LOAD_CONST               4 (())
+               STORE_NAME               7 (__static_attributes__)
+               RETURN_CONST             5 (None)
+
+Disassembly of <code object TOKEN_PRIVILEGES at 0x000001A6610FD790, file "system_monitor.py", line 40>:
+  --           COPY_FREE_VARS           1
+
+  40           RESUME                   0
+               LOAD_NAME                0 (__name__)
+               STORE_NAME               1 (__module__)
+               LOAD_CONST               0 ('enable_debug_privilege.<locals>.TOKEN_PRIVILEGES')
+               STORE_NAME               2 (__qualname__)
+               LOAD_CONST               1 (40)
+               STORE_NAME               3 (__firstlineno__)
+
+  41           LOAD_CONST               2 ('PrivilegeCount')
+               LOAD_NAME                4 (wintypes)
+               LOAD_ATTR               10 (DWORD)
+               BUILD_TUPLE              2
+               LOAD_CONST               3 ('Privileges')
+               LOAD_LOCALS
+               LOAD_FROM_DICT_OR_DEREF  0 (LUID_AND_ATTRIBUTES)
+               LOAD_CONST               4 (1)
+               BINARY_OP                5 (*)
+               BUILD_TUPLE              2
+               BUILD_LIST               2
+               STORE_NAME               6 (_fields_)
+               LOAD_CONST               5 (())
+               STORE_NAME               7 (__static_attributes__)
+               RETURN_CONST             6 (None)
+
+Disassembly of <code object force_kill_pid at 0x000001A660E3AE30, file "system_monitor.py", line 63>:
+ 63           RESUME                   0
+
+ 64           LOAD_CONST               1 (1)
+              STORE_FAST               1 (PROCESS_TERMINATE)
+
+ 65           LOAD_GLOBAL              0 (ctypes)
+              LOAD_ATTR                2 (windll)
+              LOAD_ATTR                4 (kernel32)
+              STORE_FAST               2 (kernel32)
+
+ 66           LOAD_FAST                2 (kernel32)
+              LOAD_ATTR                7 (OpenProcess + NULL|self)
+              LOAD_FAST                1 (PROCESS_TERMINATE)
+              LOAD_CONST               2 (False)
+              LOAD_FAST                0 (pid)
+              CALL                     3
+              STORE_FAST               3 (handle)
+
+ 67           LOAD_FAST                3 (handle)
+              TO_BOOL
+              POP_JUMP_IF_TRUE        27 (to L1)
+
+ 68           LOAD_CONST               2 (False)
+              LOAD_CONST               3 ('OpenProcess failed (Error ')
+              LOAD_GLOBAL              0 (ctypes)
+              LOAD_ATTR                8 (GetLastError)
+              PUSH_NULL
+              CALL                     0
+              FORMAT_SIMPLE
+              LOAD_CONST               4 (')')
+              BUILD_STRING             3
+              BUILD_TUPLE              2
+              RETURN_VALUE
+
+ 69   L1:     LOAD_FAST                2 (kernel32)
+              LOAD_ATTR               11 (TerminateProcess + NULL|self)
+              LOAD_FAST                3 (handle)
+              LOAD_CONST               1 (1)
+              CALL                     2
+              STORE_FAST               4 (success)
+
+ 70           LOAD_GLOBAL              0 (ctypes)
+              LOAD_ATTR                8 (GetLastError)
+              PUSH_NULL
+              CALL                     0
+              STORE_FAST               5 (err)
+
+ 71           LOAD_FAST                2 (kernel32)
+              LOAD_ATTR               13 (CloseHandle + NULL|self)
+              LOAD_FAST                3 (handle)
+              CALL                     1
+              POP_TOP
+
+ 72           LOAD_FAST                4 (success)
+              TO_BOOL
+              POP_JUMP_IF_TRUE         8 (to L2)
+
+ 73           LOAD_CONST               2 (False)
+              LOAD_CONST               5 ('TerminateProcess failed (Error ')
+              LOAD_FAST                5 (err)
+              FORMAT_SIMPLE
+              LOAD_CONST               4 (')')
+              BUILD_STRING             3
+              BUILD_TUPLE              2
+              RETURN_VALUE
+
+ 74   L2:     RETURN_CONST             6 ((True, 'Terminated'))
+
+Disassembly of <code object get_user_ms_email_and_pic at 0x000001A661213C90, file "system_monitor.py", line 77>:
+  77             RESUME                   0
+
+  78             LOAD_CONST               1 ('N/A')
+                 STORE_FAST               1 (email)
+
+  79             LOAD_CONST               0 (None)
+                 STORE_FAST               2 (pic_path)
+
+  80             LOAD_CONST               0 (None)
+                 STORE_FAST               3 (user_sid)
+
+  82             NOP
+
+  83     L1:     LOAD_CONST               2 ('SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\ProfileList')
+                 STORE_FAST               4 (profile_list_key)
+
+  84             LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR                2 (OpenKey)
+                 PUSH_NULL
+                 LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR                4 (HKEY_LOCAL_MACHINE)
+                 LOAD_FAST                4 (profile_list_key)
+                 CALL                     2
+                 BEFORE_WITH
+         L2:     STORE_FAST               5 (key)
+
+  85             LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR                6 (QueryInfoKey)
+                 PUSH_NULL
+                 LOAD_FAST                5 (key)
+                 CALL                     1
+                 LOAD_CONST               3 (0)
+                 BINARY_SUBSCR
+                 STORE_FAST               6 (num_subkeys)
+
+  86             LOAD_GLOBAL              9 (range + NULL)
+                 LOAD_FAST                6 (num_subkeys)
+                 CALL                     1
+                 GET_ITER
+         L3:     EXTENDED_ARG             1
+                 FOR_ITER               370 (to L12)
+                 STORE_FAST               7 (i)
+
+  87             LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR               10 (EnumKey)
+                 PUSH_NULL
+                 LOAD_FAST_LOAD_FAST     87 (key, i)
+                 CALL                     2
+                 STORE_FAST               8 (sid)
+
+  88             LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR                2 (OpenKey)
+                 PUSH_NULL
+                 LOAD_FAST_LOAD_FAST     88 (key, sid)
+                 CALL                     2
+                 BEFORE_WITH
+         L4:     STORE_FAST               9 (subkey)
+
+  89     L5:     NOP
+
+  90     L6:     LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR               12 (QueryValueEx)
+                 PUSH_NULL
+                 LOAD_FAST                9 (subkey)
+                 LOAD_CONST               4 ('ProfileImagePath')
+                 CALL                     2
+                 UNPACK_SEQUENCE          2
+                 STORE_FAST_STORE_FAST  171 (prof_path, _)
+
+  91             LOAD_GLOBAL             14 (os)
+                 LOAD_ATTR               16 (path)
+                 LOAD_ATTR               19 (basename + NULL|self)
+                 LOAD_FAST               10 (prof_path)
+                 CALL                     1
+                 LOAD_ATTR               21 (lower + NULL|self)
+                 CALL                     0
+                 LOAD_FAST                0 (username)
+                 LOAD_ATTR               21 (lower + NULL|self)
+                 CALL                     0
+                 COMPARE_OP              88 (bool(==))
+                 POP_JUMP_IF_TRUE        34 (to L7)
+                 LOAD_FAST                0 (username)
+                 LOAD_ATTR               21 (lower + NULL|self)
+                 CALL                     0
+                 LOAD_FAST               10 (prof_path)
+                 LOAD_ATTR               21 (lower + NULL|self)
+                 CALL                     0
+                 CONTAINS_OP              0
+                 POP_JUMP_IF_FALSE      189 (to L10)
+
+  92     L7:     LOAD_FAST                8 (sid)
+                 STORE_FAST               3 (user_sid)
+
+  93             LOAD_GLOBAL             14 (os)
+                 LOAD_ATTR               16 (path)
+                 LOAD_ATTR               23 (join + NULL|self)
+                 LOAD_FAST               10 (prof_path)
+                 LOAD_CONST               5 ('AppData')
+                 LOAD_CONST               6 ('Roaming')
+                 LOAD_CONST               7 ('Microsoft')
+                 LOAD_CONST               8 ('Windows')
+                 LOAD_CONST               9 ('AccountPictures')
+                 CALL                     6
+                 STORE_FAST              12 (acct_pics_dir)
+
+  94             LOAD_GLOBAL             14 (os)
+                 LOAD_ATTR               16 (path)
+                 LOAD_ATTR               25 (isdir + NULL|self)
+                 LOAD_FAST               12 (acct_pics_dir)
+                 CALL                     1
+                 TO_BOOL
+                 POP_JUMP_IF_FALSE      104 (to L8)
+
+  95             LOAD_GLOBAL             26 (glob)
+                 LOAD_ATTR               26 (glob)
+                 PUSH_NULL
+                 LOAD_GLOBAL             14 (os)
+                 LOAD_ATTR               16 (path)
+                 LOAD_ATTR               23 (join + NULL|self)
+                 LOAD_FAST               12 (acct_pics_dir)
+                 LOAD_CONST              10 ('*.*')
+                 CALL                     2
+                 CALL                     1
+                 STORE_FAST              13 (pics)
+
+  96             LOAD_FAST               13 (pics)
+                 TO_BOOL
+                 POP_JUMP_IF_FALSE       45 (to L8)
+
+  97             LOAD_FAST               13 (pics)
+                 LOAD_ATTR               29 (sort + NULL|self)
+                 LOAD_GLOBAL             14 (os)
+                 LOAD_ATTR               16 (path)
+                 LOAD_ATTR               30 (getmtime)
+                 LOAD_CONST              11 (True)
+                 LOAD_CONST              12 (('key', 'reverse'))
+                 CALL_KW                  2
+                 POP_TOP
+
+  98             LOAD_FAST               13 (pics)
+                 LOAD_CONST               3 (0)
+                 BINARY_SUBSCR
+                 STORE_FAST               2 (pic_path)
+
+  99     L8:     NOP
+
+  88     L9:     LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 CALL                     2
+                 POP_TOP
+                 POP_TOP
+                 JUMP_FORWARD            14 (to L13)
+
+  91    L10:     NOP
+
+  88    L11:     LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 CALL                     2
+                 POP_TOP
+                 EXTENDED_ARG             1
+                 JUMP_BACKWARD          373 (to L3)
+
+  86    L12:     END_FOR
+                 POP_TOP
+
+  84    L13:     LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 CALL                     2
+                 POP_TOP
+
+ 105    L14:     LOAD_FAST                3 (user_sid)
+                 TO_BOOL
+                 POP_JUMP_IF_FALSE      135 (to L24)
+                 LOAD_FAST                2 (pic_path)
+                 TO_BOOL
+                 POP_JUMP_IF_TRUE       128 (to L24)
+
+ 106             NOP
+
+ 107    L15:     LOAD_CONST              13 ('SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\AccountPicture\\Users\\')
+                 LOAD_FAST                3 (user_sid)
+                 FORMAT_SIMPLE
+                 BUILD_STRING             2
+                 STORE_FAST              14 (pic_reg)
+
+ 108             LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR                2 (OpenKey)
+                 PUSH_NULL
+                 LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR                4 (HKEY_LOCAL_MACHINE)
+                 LOAD_FAST               14 (pic_reg)
+                 CALL                     2
+                 BEFORE_WITH
+        L16:     STORE_FAST              15 (pkey)
+
+ 109             LOAD_CONST              14 (('Image1080', 'Image448', 'Image240', 'Image192', 'Image96', 'Image64', 'Image48', 'Image32'))
+                 GET_ITER
+        L17:     FOR_ITER                70 (to L22)
+                 STORE_FAST              16 (val_name)
+
+ 110    L18:     NOP
+
+ 111    L19:     LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR               12 (QueryValueEx)
+                 PUSH_NULL
+                 LOAD_FAST               15 (pkey)
+                 LOAD_FAST               16 (val_name)
+                 CALL                     2
+                 UNPACK_SEQUENCE          2
+                 STORE_FAST              17 (candidate)
+                 STORE_FAST              11 (_)
+
+ 112             LOAD_GLOBAL             14 (os)
+                 LOAD_ATTR               16 (path)
+                 LOAD_ATTR               37 (isfile + NULL|self)
+                 LOAD_FAST               17 (candidate)
+                 CALL                     1
+                 TO_BOOL
+                 POP_JUMP_IF_FALSE        4 (to L21)
+
+ 113             LOAD_FAST               17 (candidate)
+                 STORE_FAST               2 (pic_path)
+
+ 114    L20:     POP_TOP
+                 JUMP_FORWARD             4 (to L23)
+
+ 112    L21:     JUMP_BACKWARD           72 (to L17)
+
+ 109    L22:     END_FOR
+                 POP_TOP
+
+ 108    L23:     LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 CALL                     2
+                 POP_TOP
+
+ 120    L24:     LOAD_FAST                2 (pic_path)
+                 TO_BOOL
+                 POP_JUMP_IF_TRUE        40 (to L25)
+
+ 121             LOAD_CONST              15 ('C:\\ProgramData\\Microsoft\\User Account Pictures\\user-192.png')
+                 STORE_FAST              18 (default_pic)
+
+ 122             LOAD_GLOBAL             14 (os)
+                 LOAD_ATTR               16 (path)
+                 LOAD_ATTR               37 (isfile + NULL|self)
+                 LOAD_FAST               18 (default_pic)
+                 CALL                     1
+                 TO_BOOL
+                 POP_JUMP_IF_FALSE        2 (to L25)
+
+ 123             LOAD_FAST               18 (default_pic)
+                 STORE_FAST               2 (pic_path)
+
+ 125    L25:     LOAD_FAST                3 (user_sid)
+                 TO_BOOL
+                 POP_JUMP_IF_FALSE      112 (to L29)
+
+ 126             NOP
+
+ 127    L26:     LOAD_FAST                3 (user_sid)
+                 FORMAT_SIMPLE
+                 LOAD_CONST              16 ('\\Software\\Microsoft\\IdentityCRL\\UserExtendedProperties')
+                 BUILD_STRING             2
+                 STORE_FAST              19 (id_key)
+
+ 128             LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR                2 (OpenKey)
+                 PUSH_NULL
+                 LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR               38 (HKEY_USERS)
+                 LOAD_FAST               19 (id_key)
+                 CALL                     2
+                 BEFORE_WITH
+        L27:     STORE_FAST              20 (ikey)
+
+ 129             LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR                6 (QueryInfoKey)
+                 PUSH_NULL
+                 LOAD_FAST               20 (ikey)
+                 CALL                     1
+                 LOAD_CONST               3 (0)
+                 BINARY_SUBSCR
+                 LOAD_CONST               3 (0)
+                 COMPARE_OP             148 (bool(>))
+                 POP_JUMP_IF_FALSE       31 (to L28)
+
+ 130             LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR               10 (EnumKey)
+                 PUSH_NULL
+                 LOAD_FAST               20 (ikey)
+                 LOAD_CONST               3 (0)
+                 CALL                     2
+                 STORE_FAST              21 (candidate_email)
+
+ 131             LOAD_CONST              17 ('@')
+                 LOAD_FAST               21 (candidate_email)
+                 CONTAINS_OP              0
+                 POP_JUMP_IF_FALSE        2 (to L28)
+
+ 132             LOAD_FAST               21 (candidate_email)
+                 STORE_FAST               1 (email)
+
+ 128    L28:     LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 CALL                     2
+                 POP_TOP
+
+ 136    L29:     LOAD_FAST                1 (email)
+                 LOAD_CONST               1 ('N/A')
+                 COMPARE_OP              88 (bool(==))
+                 POP_JUMP_IF_FALSE      233 (to L42)
+                 LOAD_FAST                3 (user_sid)
+                 TO_BOOL
+                 POP_JUMP_IF_FALSE      226 (to L42)
+
+ 137             NOP
+
+ 138    L30:     LOAD_CONST              18 ('SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Authentication\\LogonUI\\SessionData')
+                 STORE_FAST              22 (logon_key)
+
+ 139             LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR                2 (OpenKey)
+                 PUSH_NULL
+                 LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR                4 (HKEY_LOCAL_MACHINE)
+                 LOAD_FAST               22 (logon_key)
+                 CALL                     2
+                 BEFORE_WITH
+        L31:     STORE_FAST              23 (lkey)
+
+ 140             LOAD_GLOBAL              9 (range + NULL)
+                 LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR                6 (QueryInfoKey)
+                 PUSH_NULL
+                 LOAD_FAST               23 (lkey)
+                 CALL                     1
+                 LOAD_CONST               3 (0)
+                 BINARY_SUBSCR
+                 CALL                     1
+                 GET_ITER
+        L32:     FOR_ITER               136 (to L39)
+                 STORE_FAST               7 (i)
+
+ 141             LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR               10 (EnumKey)
+                 PUSH_NULL
+                 LOAD_FAST               23 (lkey)
+                 LOAD_FAST                7 (i)
+                 CALL                     2
+                 STORE_FAST              24 (sess_id)
+
+ 142             LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR                2 (OpenKey)
+                 PUSH_NULL
+                 LOAD_FAST               23 (lkey)
+                 LOAD_FAST               24 (sess_id)
+                 CALL                     2
+                 BEFORE_WITH
+        L33:     STORE_FAST              25 (skey)
+
+ 143    L34:     NOP
+
+ 144    L35:     LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR               12 (QueryValueEx)
+                 PUSH_NULL
+                 LOAD_FAST               25 (skey)
+                 LOAD_CONST              19 ('LoggedOnUserSID')
+                 CALL                     2
+                 UNPACK_SEQUENCE          2
+                 STORE_FAST              26 (s_sid)
+                 STORE_FAST              11 (_)
+
+ 145             LOAD_FAST               26 (s_sid)
+                 LOAD_FAST                3 (user_sid)
+                 COMPARE_OP              88 (bool(==))
+                 POP_JUMP_IF_FALSE       45 (to L38)
+
+ 146             LOAD_GLOBAL              0 (winreg)
+                 LOAD_ATTR               12 (QueryValueEx)
+                 PUSH_NULL
+                 LOAD_FAST               25 (skey)
+                 LOAD_CONST              20 ('LoggedOnDisplayName')
+                 CALL                     2
+                 UNPACK_SEQUENCE          2
+                 STORE_FAST              27 (disp)
+                 STORE_FAST              11 (_)
+
+ 147             LOAD_CONST              17 ('@')
+                 LOAD_FAST               27 (disp)
+                 CONTAINS_OP              0
+                 POP_JUMP_IF_FALSE       13 (to L38)
+
+ 148             LOAD_FAST               27 (disp)
+                 STORE_FAST               1 (email)
+
+ 149    L36:     NOP
+
+ 142    L37:     LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 CALL                     2
+                 POP_TOP
+                 POP_TOP
+                 JUMP_FORWARD            12 (to L40)
+        L38:     LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 CALL                     2
+                 POP_TOP
+                 JUMP_BACKWARD          138 (to L32)
+
+ 140    L39:     END_FOR
+                 POP_TOP
+
+ 139    L40:     LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 CALL                     2
+                 POP_TOP
+
+ 155    L41:     LOAD_FAST_LOAD_FAST     18 (email, pic_path)
+                 BUILD_TUPLE              2
+                 RETURN_VALUE
+        L42:     LOAD_FAST_LOAD_FAST     18 (email, pic_path)
+                 BUILD_TUPLE              2
+                 RETURN_VALUE
+
+  --    L43:     PUSH_EXC_INFO
+
+ 100             LOAD_GLOBAL             32 (FileNotFoundError)
+                 CHECK_EXC_MATCH
+                 POP_JUMP_IF_FALSE       13 (to L46)
+                 POP_TOP
+
+ 101    L44:     POP_EXCEPT
+
+  88    L45:     LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 CALL                     2
+                 POP_TOP
+                 EXTENDED_ARG             3
+                 JUMP_BACKWARD          955 (to L3)
+
+ 100    L46:     RERAISE                  0
+
+  --    L47:     COPY                     3
+                 POP_EXCEPT
+                 RERAISE                  1
+
+  88    L48:     PUSH_EXC_INFO
+                 WITH_EXCEPT_START
+                 TO_BOOL
+                 POP_JUMP_IF_TRUE         1 (to L49)
+                 RERAISE                  2
+        L49:     POP_TOP
+        L50:     POP_EXCEPT
+                 POP_TOP
+                 POP_TOP
+                 EXTENDED_ARG             3
+                 JUMP_BACKWARD          975 (to L3)
+
+  --    L51:     COPY                     3
+                 POP_EXCEPT
+                 RERAISE                  1
+
+  84    L52:     PUSH_EXC_INFO
+                 WITH_EXCEPT_START
+                 TO_BOOL
+                 POP_JUMP_IF_TRUE         1 (to L53)
+                 RERAISE                  2
+        L53:     POP_TOP
+        L54:     POP_EXCEPT
+                 POP_TOP
+                 POP_TOP
+        L55:     EXTENDED_ARG             2
+                 JUMP_BACKWARD_NO_INTERRUPT 610 (to L14)
+
+  --    L56:     COPY                     3
+                 POP_EXCEPT
+                 RERAISE                  1
+        L57:     PUSH_EXC_INFO
+
+ 102             LOAD_GLOBAL             34 (Exception)
+                 CHECK_EXC_MATCH
+                 POP_JUMP_IF_FALSE        4 (to L59)
+                 POP_TOP
+
+ 103    L58:     POP_EXCEPT
+                 EXTENDED_ARG             2
+                 JUMP_BACKWARD_NO_INTERRUPT 626 (to L14)
+
+ 102    L59:     RERAISE                  0
+
+  --    L60:     COPY                     3
+                 POP_EXCEPT
+                 RERAISE                  1
+        L61:     PUSH_EXC_INFO
+
+ 115             LOAD_GLOBAL             32 (FileNotFoundError)
+                 CHECK_EXC_MATCH
+                 POP_JUMP_IF_FALSE        5 (to L63)
+                 POP_TOP
+
+ 116    L62:     POP_EXCEPT
+                 EXTENDED_ARG             2
+                 JUMP_BACKWARD          584 (to L17)
+
+ 115    L63:     RERAISE                  0
+
+  --    L64:     COPY                     3
+                 POP_EXCEPT
+                 RERAISE                  1
+
+ 108    L65:     PUSH_EXC_INFO
+                 WITH_EXCEPT_START
+                 TO_BOOL
+                 POP_JUMP_IF_TRUE         1 (to L66)
+                 RERAISE                  2
+        L66:     POP_TOP
+        L67:     POP_EXCEPT
+                 POP_TOP
+                 POP_TOP
+        L68:     EXTENDED_ARG             2
+                 JUMP_BACKWARD_NO_INTERRUPT 521 (to L24)
+
+  --    L69:     COPY                     3
+                 POP_EXCEPT
+                 RERAISE                  1
+        L70:     PUSH_EXC_INFO
+
+ 117             LOAD_GLOBAL             34 (Exception)
+                 CHECK_EXC_MATCH
+                 POP_JUMP_IF_FALSE        4 (to L72)
+                 POP_TOP
+
+ 118    L71:     POP_EXCEPT
+                 EXTENDED_ARG             2
+                 JUMP_BACKWARD_NO_INTERRUPT 537 (to L24)
+
+ 117    L72:     RERAISE                  0
+
+  --    L73:     COPY                     3
+                 POP_EXCEPT
+                 RERAISE                  1
+
+ 128    L74:     PUSH_EXC_INFO
+                 WITH_EXCEPT_START
+                 TO_BOOL
+                 POP_JUMP_IF_TRUE         1 (to L75)
+                 RERAISE                  2
+        L75:     POP_TOP
+        L76:     POP_EXCEPT
+                 POP_TOP
+                 POP_TOP
+        L77:     EXTENDED_ARG             1
+                 JUMP_BACKWARD_NO_INTERRUPT 390 (to L29)
+
+  --    L78:     COPY                     3
+                 POP_EXCEPT
+                 RERAISE                  1
+        L79:     PUSH_EXC_INFO
+
+ 133             LOAD_GLOBAL             34 (Exception)
+                 CHECK_EXC_MATCH
+                 POP_JUMP_IF_FALSE        4 (to L81)
+                 POP_TOP
+
+ 134    L80:     POP_EXCEPT
+                 EXTENDED_ARG             1
+                 JUMP_BACKWARD_NO_INTERRUPT 406 (to L29)
+
+ 133    L81:     RERAISE                  0
+
+  --    L82:     COPY                     3
+                 POP_EXCEPT
+                 RERAISE                  1
+        L83:     PUSH_EXC_INFO
+
+ 150             LOAD_GLOBAL             32 (FileNotFoundError)
+                 CHECK_EXC_MATCH
+                 POP_JUMP_IF_FALSE       13 (to L86)
+                 POP_TOP
+
+ 151    L84:     POP_EXCEPT
+
+ 142    L85:     LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 LOAD_CONST               0 (None)
+                 CALL                     2
+                 POP_TOP
+                 EXTENDED_ARG             1
+                 JUMP_BACKWARD          344 (to L32)
+
+ 150    L86:     RERAISE                  0
+
+  --    L87:     COPY                     3
+                 POP_EXCEPT
+                 RERAISE                  1
+
+ 142    L88:     PUSH_EXC_INFO
+                 WITH_EXCEPT_START
+                 TO_BOOL
+                 POP_JUMP_IF_TRUE         1 (to L89)
+                 RERAISE                  2
+        L89:     POP_TOP
+        L90:     POP_EXCEPT
+                 POP_TOP
+                 POP_TOP
+                 EXTENDED_ARG             1
+                 JUMP_BACKWARD          364 (to L32)
+
+  --    L91:     COPY                     3
+                 POP_EXCEPT
+                 RERAISE                  1
+
+ 139    L92:     PUSH_EXC_INFO
+                 WITH_EXCEPT_START
+                 TO_BOOL
+                 POP_JUMP_IF_TRUE         1 (to L93)
+                 RERAISE                  2
+        L93:     POP_TOP
+        L94:     POP_EXCEPT
+                 POP_TOP
+                 POP_TOP
+
+ 155    L95:     LOAD_FAST_LOAD_FAST     18 (email, pic_path)
+                 BUILD_TUPLE              2
+                 RETURN_VALUE
+
+  --    L96:     COPY                     3
+                 POP_EXCEPT
+                 RERAISE                  1
+        L97:     PUSH_EXC_INFO
+
+ 152             LOAD_GLOBAL             34 (Exception)
+                 CHECK_EXC_MATCH
+                 POP_JUMP_IF_FALSE        5 (to L99)
+                 POP_TOP
+
+ 153    L98:     POP_EXCEPT
+
+ 155             LOAD_FAST_LOAD_FAST     18 (email, pic_path)
+                 BUILD_TUPLE              2
+                 RETURN_VALUE
+
+ 152    L99:     RERAISE                  0
+
+  --   L100:     COPY                     3
+                 POP_EXCEPT
+                 RERAISE                  1
+ExceptionTable:
+  L1 to L2 -> L57 [0]
+  L2 to L4 -> L52 [1] lasti
+  L4 to L5 -> L48 [3] lasti
+  L6 to L8 -> L43 [3]
+  L9 to L10 -> L52 [1] lasti
+  L11 to L13 -> L52 [1] lasti
+  L13 to L14 -> L57 [0]
+  L15 to L16 -> L70 [0]
+  L16 to L18 -> L65 [1] lasti
+  L19 to L20 -> L61 [2]
+  L20 to L23 -> L65 [1] lasti
+  L23 to L24 -> L70 [0]
+  L26 to L27 -> L79 [0]
+  L27 to L28 -> L74 [1] lasti
+  L28 to L29 -> L79 [0]
+  L30 to L31 -> L97 [0]
+  L31 to L33 -> L92 [1] lasti
+  L33 to L34 -> L88 [3] lasti
+  L35 to L36 -> L83 [3]
+  L37 to L40 -> L92 [1] lasti
+  L40 to L41 -> L97 [0]
+  L43 to L44 -> L47 [4] lasti
+  L44 to L45 -> L48 [3] lasti
+  L45 to L46 -> L52 [1] lasti
+  L46 to L47 -> L47 [4] lasti
+  L47 to L48 -> L48 [3] lasti
+  L48 to L50 -> L51 [5] lasti
+  L50 to L52 -> L52 [1] lasti
+  L52 to L54 -> L56 [3] lasti
+  L54 to L55 -> L57 [0]
+  L56 to L57 -> L57 [0]
+  L57 to L58 -> L60 [1] lasti
+  L59 to L60 -> L60 [1] lasti
+  L61 to L62 -> L64 [3] lasti
+  L62 to L63 -> L65 [1] lasti
+  L63 to L64 -> L64 [3] lasti
+  L64 to L65 -> L65 [1] lasti
+  L65 to L67 -> L69 [3] lasti
+  L67 to L68 -> L70 [0]
+  L69 to L70 -> L70 [0]
+  L70 to L71 -> L73 [1] lasti
+  L72 to L73 -> L73 [1] lasti
+  L74 to L76 -> L78 [3] lasti
+  L76 to L77 -> L79 [0]
+  L78 to L79 -> L79 [0]
+  L79 to L80 -> L82 [1] lasti
+  L81 to L82 -> L82 [1] lasti
+  L83 to L84 -> L87 [4] lasti
+  L84 to L85 -> L88 [3] lasti
+  L85 to L86 -> L92 [1] lasti
+  L86 to L87 -> L87 [4] lasti
+  L87 to L88 -> L88 [3] lasti
+  L88 to L90 -> L91 [5] lasti
+  L90 to L92 -> L92 [1] lasti
+  L92 to L94 -> L96 [3] lasti
+  L94 to L95 -> L97 [0]
+  L96 to L97 -> L97 [0]
+  L97 to L98 -> L100 [1] lasti
+  L99 to L100 -> L100 [1] lasti
+
+Disassembly of <code object create_circular_avatar at 0x000001A661204170, file "system_monitor.py", line 157>:
+ 157           RESUME                   0
+
+ 158           LOAD_GLOBAL              0 (HAS_PIL)
+               TO_BOOL
+               POP_JUMP_IF_TRUE         1 (to L1)
+
+ 159           RETURN_CONST             0 (None)
+
+ 160   L1:     NOP
+
+ 161   L2:     LOAD_FAST                0 (pic_path)
+               TO_BOOL
+               POP_JUMP_IF_FALSE      114 (to L3)
+               LOAD_GLOBAL              2 (os)
+               LOAD_ATTR                4 (path)
+               LOAD_ATTR                7 (isfile + NULL|self)
+               LOAD_FAST                0 (pic_path)
+               CALL                     1
+               TO_BOOL
+               POP_JUMP_IF_FALSE       78 (to L3)
+
+ 162           LOAD_GLOBAL              8 (Image)
+               LOAD_ATTR               10 (open)
+               PUSH_NULL
+               LOAD_FAST                0 (pic_path)
+               CALL                     1
+               LOAD_ATTR               13 (convert + NULL|self)
+               LOAD_CONST               1 ('RGBA')
+               CALL                     1
+               LOAD_ATTR               15 (resize + NULL|self)
+               LOAD_FAST                1 (size)
+               LOAD_GLOBAL              8 (Image)
+               LOAD_ATTR               16 (Resampling)
+               LOAD_ATTR               18 (LANCZOS)
+               CALL                     2
+               STORE_FAST               2 (img)
+               JUMP_FORWARD            24 (to L4)
+
+ 164   L3:     LOAD_GLOBAL              8 (Image)
+               LOAD_ATTR               20 (new)
+               PUSH_NULL
+               LOAD_CONST               1 ('RGBA')
+               LOAD_FAST                1 (size)
+               LOAD_CONST               2 ((0, 120, 212, 255))
+               CALL                     3
+               STORE_FAST               2 (img)
+
+ 166   L4:     LOAD_GLOBAL              8 (Image)
+               LOAD_ATTR               20 (new)
+               PUSH_NULL
+               LOAD_CONST               3 ('L')
+               LOAD_FAST                1 (size)
+               LOAD_CONST               4 (0)
+               CALL                     3
+               STORE_FAST               3 (mask)
+
+ 167           LOAD_GLOBAL             22 (ImageDraw)
+               LOAD_ATTR               24 (Draw)
+               PUSH_NULL
+               LOAD_FAST                3 (mask)
+               CALL                     1
+               STORE_FAST               4 (draw)
+
+ 168           LOAD_FAST                4 (draw)
+               LOAD_ATTR               27 (ellipse + NULL|self)
+               LOAD_CONST               4 (0)
+               LOAD_CONST               4 (0)
+               LOAD_FAST                1 (size)
+               LOAD_CONST               4 (0)
+               BINARY_SUBSCR
+               LOAD_FAST                1 (size)
+               LOAD_CONST               5 (1)
+               BINARY_SUBSCR
+               BUILD_TUPLE              4
+               LOAD_CONST               6 (255)
+               LOAD_CONST               7 (('fill',))
+               CALL_KW                  2
+               POP_TOP
+
+ 169           LOAD_GLOBAL              8 (Image)
+               LOAD_ATTR               20 (new)
+               PUSH_NULL
+               LOAD_CONST               1 ('RGBA')
+               LOAD_FAST                1 (size)
+               LOAD_CONST               8 ((0, 0, 0, 0))
+               CALL                     3
+               STORE_FAST               5 (result)
+
+ 170           LOAD_FAST                5 (result)
+               LOAD_ATTR               29 (paste + NULL|self)
+               LOAD_FAST                2 (img)
+               LOAD_CONST               9 ((0, 0))
+               LOAD_FAST                3 (mask)
+               LOAD_CONST              10 (('mask',))
+               CALL_KW                  3
+               POP_TOP
+
+ 171           LOAD_GLOBAL             30 (ctk)
+               LOAD_ATTR               32 (CTkImage)
+               PUSH_NULL
+               LOAD_FAST_LOAD_FAST     85 (result, result)
+               LOAD_FAST                1 (size)
+               LOAD_CONST              11 (('light_image', 'dark_image', 'size'))
+               CALL_KW                  3
+       L5:     RETURN_VALUE
+
+  --   L6:     PUSH_EXC_INFO
+
+ 172           LOAD_GLOBAL             34 (Exception)
+               CHECK_EXC_MATCH
+               POP_JUMP_IF_FALSE        3 (to L8)
+               POP_TOP
+
+ 173   L7:     POP_EXCEPT
+               RETURN_CONST             0 (None)
+
+ 172   L8:     RERAISE                  0
+
+  --   L9:     COPY                     3
+               POP_EXCEPT
+               RERAISE                  1
+ExceptionTable:
+  L2 to L5 -> L6 [0]
+  L6 to L7 -> L9 [1] lasti
+  L8 to L9 -> L9 [1] lasti
+
+Disassembly of <code object get_active_sessions at 0x000001A661214750, file "system_monitor.py", line 175>:
+ 175            RESUME                   0
+
+ 176            BUILD_MAP                0
+                STORE_FAST               0 (sessions)
+
+ 177            NOP
+
+ 178    L1:     LOAD_GLOBAL              0 (subprocess)
+                LOAD_ATTR                2 (check_output)
+                PUSH_NULL
+
+ 179            LOAD_CONST               1 ('query')
+                LOAD_CONST               2 ('user')
+                BUILD_LIST               2
+                LOAD_GLOBAL              0 (subprocess)
+                LOAD_ATTR                4 (DEVNULL)
+                LOAD_CONST               3 (134217728)
+
+ 178            LOAD_CONST               4 (('stderr', 'creationflags'))
+                CALL_KW                  3
+
+ 180            LOAD_ATTR                7 (decode + NULL|self)
+                LOAD_CONST               5 ('ignore')
+                LOAD_CONST               6 (('errors',))
+                CALL_KW                  1
+
+ 178            STORE_FAST               1 (out)
+
+ 181            LOAD_FAST                1 (out)
+                LOAD_ATTR                9 (splitlines + NULL|self)
+                CALL                     0
+                LOAD_CONST               7 (1)
+                LOAD_CONST               0 (None)
+                BINARY_SLICE
+                GET_ITER
+        L2:     FOR_ITER               181 (to L12)
+                STORE_FAST               2 (line)
+
+ 182            LOAD_FAST                2 (line)
+                LOAD_ATTR               11 (lstrip + NULL|self)
+                LOAD_CONST               8 ('>')
+                CALL                     1
+                LOAD_ATTR               13 (strip + NULL|self)
+                CALL                     0
+                STORE_FAST               3 (clean)
+
+ 183            LOAD_FAST                3 (clean)
+                LOAD_ATTR               15 (split + NULL|self)
+                CALL                     0
+                STORE_FAST               4 (parts)
+
+ 184            LOAD_GLOBAL             17 (len + NULL)
+                LOAD_FAST                4 (parts)
+                CALL                     1
+                LOAD_CONST               9 (3)
+                COMPARE_OP             188 (bool(>=))
+        L3:     POP_JUMP_IF_TRUE         2 (to L4)
+                JUMP_BACKWARD           67 (to L2)
+
+ 185    L4:     LOAD_FAST                4 (parts)
+                LOAD_CONST              10 (0)
+                BINARY_SUBSCR
+                STORE_FAST               5 (uname)
+
+ 186            LOAD_CONST               0 (None)
+                STORE_FAST               6 (sess_id)
+
+ 187            LOAD_CONST              11 ('Active')
+                STORE_FAST               7 (state)
+
+ 188            LOAD_FAST                4 (parts)
+                LOAD_CONST               7 (1)
+                LOAD_CONST              12 (4)
+                BINARY_SLICE
+                GET_ITER
+        L5:     FOR_ITER                74 (to L11)
+                STORE_FAST               8 (token)
+
+ 189            LOAD_FAST                8 (token)
+                LOAD_ATTR               19 (isdigit + NULL|self)
+                CALL                     0
+                TO_BOOL
+                POP_JUMP_IF_FALSE        4 (to L6)
+
+ 190            LOAD_FAST                8 (token)
+                STORE_FAST               6 (sess_id)
+                JUMP_BACKWARD           28 (to L5)
+
+ 191    L6:     LOAD_FAST                8 (token)
+                LOAD_ATTR               21 (lower + NULL|self)
+                CALL                     0
+                LOAD_CONST              13 (('active', 'disc', 'disconnected'))
+                CONTAINS_OP              0
+        L7:     POP_JUMP_IF_TRUE         2 (to L8)
+                JUMP_BACKWARD           50 (to L5)
+
+ 192    L8:     LOAD_FAST                8 (token)
+                LOAD_ATTR               21 (lower + NULL|self)
+                CALL                     0
+                LOAD_CONST              14 ('active')
+                COMPARE_OP              88 (bool(==))
+                POP_JUMP_IF_FALSE        2 (to L9)
+                LOAD_CONST              11 ('Active')
+                JUMP_FORWARD             1 (to L10)
+        L9:     LOAD_CONST              15 ('Disconnected')
+       L10:     STORE_FAST               7 (state)
+                JUMP_BACKWARD           76 (to L5)
+
+ 188   L11:     END_FOR
+                POP_TOP
+
+ 194            LOAD_FAST                5 (uname)
+
+ 195            LOAD_FAST                6 (sess_id)
+
+ 196            LOAD_FAST                7 (state)
+
+ 193            LOAD_CONST              16 (('username', 'session_id', 'state'))
+                BUILD_CONST_KEY_MAP      3
+                LOAD_FAST_LOAD_FAST      5 (sessions, uname)
+                LOAD_ATTR               21 (lower + NULL|self)
+                CALL                     0
+                STORE_SUBSCR
+                JUMP_BACKWARD          183 (to L2)
+
+ 181   L12:     END_FOR
+                POP_TOP
+
+ 201   L13:     LOAD_GLOBAL             24 (psutil)
+                LOAD_ATTR               26 (users)
+                PUSH_NULL
+                CALL                     0
+                GET_ITER
+       L14:     FOR_ITER                54 (to L16)
+                STORE_FAST               9 (u)
+
+ 202            LOAD_FAST                9 (u)
+                LOAD_ATTR               28 (name)
+                LOAD_ATTR               21 (lower + NULL|self)
+                CALL                     0
+                STORE_FAST              10 (key)
+
+ 203            LOAD_FAST_LOAD_FAST    160 (key, sessions)
+                CONTAINS_OP              1
+                POP_JUMP_IF_TRUE         2 (to L15)
+                JUMP_BACKWARD           36 (to L14)
+
+ 205   L15:     LOAD_FAST                9 (u)
+                LOAD_ATTR               28 (name)
+
+ 206            LOAD_CONST               0 (None)
+
+ 207            LOAD_CONST              11 ('Active')
+
+ 204            LOAD_CONST              16 (('username', 'session_id', 'state'))
+                BUILD_CONST_KEY_MAP      3
+                LOAD_FAST_LOAD_FAST     10 (sessions, key)
+                STORE_SUBSCR
+                JUMP_BACKWARD           56 (to L14)
+
+ 201   L16:     END_FOR
+                POP_TOP
+
+ 210            LOAD_GLOBAL             30 (os)
+                LOAD_ATTR               32 (environ)
+                LOAD_ATTR               35 (get + NULL|self)
+                LOAD_CONST              17 ('USERNAME')
+                LOAD_CONST              18 ('')
+                CALL                     2
+                STORE_FAST              11 (curr)
+
+ 211            LOAD_FAST               11 (curr)
+                TO_BOOL
+                POP_JUMP_IF_FALSE       42 (to L17)
+                LOAD_FAST               11 (curr)
+                LOAD_ATTR               21 (lower + NULL|self)
+                CALL                     0
+                LOAD_FAST                0 (sessions)
+                CONTAINS_OP              1
+                POP_JUMP_IF_FALSE       22 (to L17)
+
+ 213            LOAD_FAST               11 (curr)
+
+ 214            LOAD_CONST               0 (None)
+
+ 215            LOAD_CONST              11 ('Active')
+
+ 212            LOAD_CONST              16 (('username', 'session_id', 'state'))
+                BUILD_CONST_KEY_MAP      3
+                LOAD_FAST_LOAD_FAST     11 (sessions, curr)
+                LOAD_ATTR               21 (lower + NULL|self)
+                CALL                     0
+                STORE_SUBSCR
+
+ 217   L17:     LOAD_GLOBAL             37 (list + NULL)
+                LOAD_FAST                0 (sessions)
+                LOAD_ATTR               39 (values + NULL|self)
+                CALL                     0
+                CALL                     1
+                RETURN_VALUE
+
+  --   L18:     PUSH_EXC_INFO
+
+ 198            LOAD_GLOBAL             22 (Exception)
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE        3 (to L20)
+                POP_TOP
+
+ 199   L19:     POP_EXCEPT
+                JUMP_BACKWARD_NO_INTERRUPT 197 (to L13)
+
+ 198   L20:     RERAISE                  0
+
+  --   L21:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+ExceptionTable:
+  L1 to L3 -> L18 [0]
+  L4 to L7 -> L18 [0]
+  L8 to L13 -> L18 [0]
+  L18 to L19 -> L21 [1] lasti
+  L20 to L21 -> L21 [1] lasti
+
+Disassembly of <code object get_temperatures at 0x000001A6612246B0, file "system_monitor.py", line 220>:
+ 220            RESUME                   0
+
+ 221            BUILD_LIST               0
+                STORE_FAST               0 (temps)
+
+ 222            NOP
+
+ 223    L1:     LOAD_GLOBAL              0 (subprocess)
+                LOAD_ATTR                2 (check_output)
+                PUSH_NULL
+
+ 224            BUILD_LIST               0
+                LOAD_CONST               1 (('nvidia-smi', '--query-gpu=name,temperature.gpu', '--format=csv,noheader,nounits'))
+                LIST_EXTEND              1
+
+ 225            LOAD_GLOBAL              0 (subprocess)
+                LOAD_ATTR                4 (DEVNULL)
+                LOAD_CONST               2 (134217728)
+                LOAD_CONST               3 (1)
+
+ 223            LOAD_CONST               4 (('stderr', 'creationflags', 'timeout'))
+                CALL_KW                  4
+
+ 226            LOAD_ATTR                7 (decode + NULL|self)
+                CALL                     0
+                LOAD_ATTR                9 (strip + NULL|self)
+                CALL                     0
+
+ 223            STORE_FAST               1 (out)
+
+ 227            LOAD_FAST                1 (out)
+                LOAD_ATTR               11 (splitlines + NULL|self)
+                CALL                     0
+                GET_ITER
+        L2:     FOR_ITER                98 (to L9)
+                STORE_FAST               2 (line)
+
+ 228            LOAD_FAST                2 (line)
+                LOAD_ATTR               13 (split + NULL|self)
+                LOAD_CONST               5 (',')
+                CALL                     1
+                GET_ITER
+                LOAD_FAST_AND_CLEAR      3 (p)
+                SWAP                     2
+        L3:     BUILD_LIST               0
+                SWAP                     2
+                GET_ITER
+        L4:     FOR_ITER                18 (to L5)
+                STORE_FAST_LOAD_FAST    51 (p, p)
+                LOAD_ATTR                9 (strip + NULL|self)
+                CALL                     0
+                LIST_APPEND              2
+                JUMP_BACKWARD           20 (to L4)
+        L5:     END_FOR
+                POP_TOP
+        L6:     STORE_FAST               4 (parts)
+                STORE_FAST               3 (p)
+
+ 229            LOAD_GLOBAL             15 (len + NULL)
+                LOAD_FAST                4 (parts)
+                CALL                     1
+                LOAD_CONST               6 (2)
+                COMPARE_OP              88 (bool(==))
+        L7:     POP_JUMP_IF_TRUE         2 (to L8)
+                JUMP_BACKWARD           66 (to L2)
+
+ 230    L8:     LOAD_FAST                0 (temps)
+                LOAD_ATTR               17 (append + NULL|self)
+                LOAD_CONST               7 ('GPU (')
+                LOAD_FAST                4 (parts)
+                LOAD_CONST               8 (0)
+                BINARY_SUBSCR
+                FORMAT_SIMPLE
+                LOAD_CONST               9 (')')
+                BUILD_STRING             3
+                LOAD_FAST                4 (parts)
+                LOAD_CONST               3 (1)
+                BINARY_SUBSCR
+                FORMAT_SIMPLE
+                LOAD_CONST              10 (' °C')
+                BUILD_STRING             2
+                BUILD_TUPLE              2
+                CALL                     1
+                POP_TOP
+                JUMP_BACKWARD          100 (to L2)
+
+ 227    L9:     END_FOR
+                POP_TOP
+
+ 234   L10:     NOP
+
+ 235   L11:     LOAD_CONST              11 ('Get-CimInstance -Namespace root/WMI -ClassName MSAcpi_ThermalZoneTemperature | Select-Object -ExpandProperty CurrentTemperature')
+                STORE_FAST               5 (cmd)
+
+ 236            LOAD_GLOBAL              0 (subprocess)
+                LOAD_ATTR                2 (check_output)
+                PUSH_NULL
+
+ 237            LOAD_CONST              12 ('powershell')
+                LOAD_CONST              13 ('-NoProfile')
+                LOAD_CONST              14 ('-Command')
+                LOAD_FAST                5 (cmd)
+                BUILD_LIST               4
+
+ 238            LOAD_GLOBAL              0 (subprocess)
+                LOAD_ATTR                4 (DEVNULL)
+                LOAD_CONST               2 (134217728)
+                LOAD_CONST               6 (2)
+
+ 236            LOAD_CONST               4 (('stderr', 'creationflags', 'timeout'))
+                CALL_KW                  4
+
+ 239            LOAD_ATTR                7 (decode + NULL|self)
+                CALL                     0
+                LOAD_ATTR                9 (strip + NULL|self)
+                CALL                     0
+
+ 236            STORE_FAST               1 (out)
+
+ 240            LOAD_GLOBAL             21 (enumerate + NULL)
+                LOAD_FAST                1 (out)
+                LOAD_ATTR               11 (splitlines + NULL|self)
+                CALL                     0
+                LOAD_CONST               3 (1)
+                CALL                     2
+                GET_ITER
+       L12:     FOR_ITER               118 (to L19)
+                UNPACK_SEQUENCE          2
+                STORE_FAST_STORE_FAST   98 (idx, line)
+
+ 241            LOAD_FAST                2 (line)
+                LOAD_ATTR                9 (strip + NULL|self)
+                CALL                     0
+                LOAD_ATTR               23 (isdigit + NULL|self)
+                CALL                     0
+                TO_BOOL
+       L13:     POP_JUMP_IF_TRUE         2 (to L14)
+                JUMP_BACKWARD           42 (to L12)
+
+ 242   L14:     LOAD_GLOBAL             25 (int + NULL)
+                LOAD_FAST                2 (line)
+                LOAD_ATTR                9 (strip + NULL|self)
+                CALL                     0
+                CALL                     1
+                LOAD_CONST              15 (10.0)
+                BINARY_OP               11 (/)
+                LOAD_CONST              16 (273.15)
+                BINARY_OP               10 (-)
+                STORE_FAST               7 (celsius)
+
+ 243            LOAD_CONST               8 (0)
+                LOAD_FAST                7 (celsius)
+                SWAP                     2
+                COPY                     2
+                COMPARE_OP              18 (bool(<))
+                POP_JUMP_IF_FALSE        8 (to L17)
+                LOAD_CONST              17 (130)
+                COMPARE_OP              18 (bool(<))
+       L15:     POP_JUMP_IF_TRUE         2 (to L16)
+                JUMP_BACKWARD           88 (to L12)
+       L16:     JUMP_FORWARD             3 (to L18)
+       L17:     POP_TOP
+                JUMP_BACKWARD           92 (to L12)
+
+ 244   L18:     LOAD_FAST                0 (temps)
+                LOAD_ATTR               17 (append + NULL|self)
+                LOAD_CONST              18 ('ACPI Thermal Zone #')
+                LOAD_FAST                6 (idx)
+                FORMAT_SIMPLE
+                BUILD_STRING             2
+                LOAD_FAST                7 (celsius)
+                LOAD_CONST              19 ('.1f')
+                FORMAT_WITH_SPEC
+                LOAD_CONST              10 (' °C')
+                BUILD_STRING             2
+                BUILD_TUPLE              2
+                CALL                     1
+                POP_TOP
+                JUMP_BACKWARD          120 (to L12)
+
+ 240   L19:     END_FOR
+                POP_TOP
+
+ 248   L20:     LOAD_FAST                0 (temps)
+                TO_BOOL
+                POP_JUMP_IF_TRUE        17 (to L21)
+
+ 249            LOAD_FAST                0 (temps)
+                LOAD_ATTR               17 (append + NULL|self)
+                LOAD_CONST              20 (('Hardware Sensors', 'Blocked by motherboard firmware (requires kernel driver)'))
+                CALL                     1
+                POP_TOP
+
+ 250   L21:     LOAD_FAST                0 (temps)
+                RETURN_VALUE
+
+  --   L22:     SWAP                     2
+                POP_TOP
+
+ 228            SWAP                     2
+                STORE_FAST               3 (p)
+                RERAISE                  0
+
+  --   L23:     PUSH_EXC_INFO
+
+ 231            LOAD_GLOBAL             18 (Exception)
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE        4 (to L25)
+                POP_TOP
+
+ 232   L24:     POP_EXCEPT
+                EXTENDED_ARG             1
+                JUMP_BACKWARD_NO_INTERRUPT 264 (to L10)
+
+ 231   L25:     RERAISE                  0
+
+  --   L26:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+       L27:     PUSH_EXC_INFO
+
+ 245            LOAD_GLOBAL             18 (Exception)
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE        3 (to L29)
+                POP_TOP
+
+ 246   L28:     POP_EXCEPT
+                JUMP_BACKWARD_NO_INTERRUPT 60 (to L20)
+
+ 245   L29:     RERAISE                  0
+
+  --   L30:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+ExceptionTable:
+  L1 to L3 -> L23 [0]
+  L3 to L6 -> L22 [3]
+  L6 to L7 -> L23 [0]
+  L8 to L10 -> L23 [0]
+  L11 to L13 -> L27 [0]
+  L14 to L15 -> L27 [0]
+  L16 to L20 -> L27 [0]
+  L22 to L23 -> L23 [0]
+  L23 to L24 -> L26 [1] lasti
+  L25 to L26 -> L26 [1] lasti
+  L27 to L28 -> L30 [1] lasti
+  L29 to L30 -> L30 [1] lasti
+
+Disassembly of <code object Win11TaskManager at 0x000001A661150160, file "system_monitor.py", line 264>:
+  --           MAKE_CELL                0 (__class__)
+
+ 264           RESUME                   0
+               LOAD_NAME                0 (__name__)
+               STORE_NAME               1 (__module__)
+               LOAD_CONST               0 ('Win11TaskManager')
+               STORE_NAME               2 (__qualname__)
+               LOAD_CONST               1 (264)
+               STORE_NAME               3 (__firstlineno__)
+
+ 265           LOAD_FAST                0 (__class__)
+               BUILD_TUPLE              1
+               LOAD_CONST               2 (<code object __init__ at 0x000001A660DFB860, file "system_monitor.py", line 265>)
+               MAKE_FUNCTION
+               SET_FUNCTION_ATTRIBUTE   8 (closure)
+               STORE_NAME               4 (__init__)
+
+ 290           LOAD_CONST               3 (<code object build_sidebar at 0x000001A6612156D0, file "system_monitor.py", line 290>)
+               MAKE_FUNCTION
+               STORE_NAME               5 (build_sidebar)
+
+ 323           LOAD_CONST               4 (<code object build_pages at 0x000001A66123FA80, file "system_monitor.py", line 323>)
+               MAKE_FUNCTION
+               STORE_NAME               6 (build_pages)
+
+ 430           LOAD_CONST               5 (<code object create_metric_card at 0x000001A661214BC0, file "system_monitor.py", line 430>)
+               MAKE_FUNCTION
+               STORE_NAME               7 (create_metric_card)
+
+ 445           LOAD_CONST               6 (<code object select_tab at 0x000001A660E3B230, file "system_monitor.py", line 445>)
+               MAKE_FUNCTION
+               STORE_NAME               8 (select_tab)
+
+ 456           LOAD_CONST               7 (<code object update_users at 0x000001A66123EF30, file "system_monitor.py", line 456>)
+               MAKE_FUNCTION
+               STORE_NAME               9 (update_users)
+
+ 517           LOAD_CONST               8 (<code object end_user_session at 0x000001A66123F5B0, file "system_monitor.py", line 517>)
+               MAKE_FUNCTION
+               STORE_NAME              10 (end_user_session)
+
+ 533           LOAD_CONST               9 (<code object refresh_temperatures at 0x000001A661202620, file "system_monitor.py", line 533>)
+               MAKE_FUNCTION
+               STORE_NAME              11 (refresh_temperatures)
+
+ 542           LOAD_CONST              10 (<code object update_live_metrics at 0x000001A660DE3A40, file "system_monitor.py", line 542>)
+               MAKE_FUNCTION
+               STORE_NAME              12 (update_live_metrics)
+
+ 570           LOAD_CONST              11 (<code object update_processes at 0x000001A661240880, file "system_monitor.py", line 570>)
+               MAKE_FUNCTION
+               STORE_NAME              13 (update_processes)
+
+ 601           LOAD_CONST              12 (<code object kill_process at 0x000001A661215420, file "system_monitor.py", line 601>)
+               MAKE_FUNCTION
+               STORE_NAME              14 (kill_process)
+               LOAD_CONST              13 (('avatar_refs', 'cpu_bar', 'cpu_card', 'cpu_val_lbl', 'current_user', 'debug_enabled', 'disk_bar', 'disk_card', 'disk_val_lbl', 'last_net', 'last_net_time', 'nav_buttons', 'net_bar', 'net_card', 'net_val_lbl', 'pages', 'proc_list', 'ram_bar', 'ram_card', 'ram_val_lbl', 'search_var', 'sidebar', 'temp_container', 'users_list'))
+               STORE_NAME              15 (__static_attributes__)
+               LOAD_FAST                0 (__class__)
+               COPY                     1
+               STORE_NAME              16 (__classcell__)
+               RETURN_VALUE
+
+Disassembly of <code object __init__ at 0x000001A660DFB860, file "system_monitor.py", line 265>:
+  --           COPY_FREE_VARS           1
+
+ 265           RESUME                   0
+
+ 266           LOAD_GLOBAL              0 (super)
+               LOAD_DEREF               2 (__class__)
+               LOAD_FAST                0 (self)
+               LOAD_SUPER_ATTR          5 (__init__ + NULL|self)
+               CALL                     0
+               POP_TOP
+
+ 267           LOAD_FAST_LOAD_FAST     16 (debug_enabled, self)
+               STORE_ATTR               2 (debug_enabled)
+
+ 268           LOAD_GLOBAL              6 (os)
+               LOAD_ATTR                8 (environ)
+               LOAD_ATTR               11 (get + NULL|self)
+               LOAD_CONST               1 ('USERNAME')
+               LOAD_CONST               2 ('')
+               CALL                     2
+               LOAD_ATTR               13 (lower + NULL|self)
+               CALL                     0
+               LOAD_FAST                0 (self)
+               STORE_ATTR               7 (current_user)
+
+ 269           BUILD_LIST               0
+               LOAD_FAST                0 (self)
+               STORE_ATTR               8 (avatar_refs)
+
+ 271           LOAD_FAST                0 (self)
+               LOAD_ATTR               19 (title + NULL|self)
+               LOAD_CONST               3 ('System Informer 11')
+               CALL                     1
+               POP_TOP
+
+ 272           LOAD_FAST                0 (self)
+               LOAD_ATTR               21 (geometry + NULL|self)
+               LOAD_CONST               4 ('900x620')
+               CALL                     1
+               POP_TOP
+
+ 273           LOAD_FAST                0 (self)
+               LOAD_ATTR               23 (minsize + NULL|self)
+               LOAD_CONST               5 (840)
+               LOAD_CONST               6 (560)
+               CALL                     2
+               POP_TOP
+
+ 274           LOAD_FAST                0 (self)
+               LOAD_ATTR               25 (configure + NULL|self)
+               LOAD_GLOBAL             26 (WIN11_BG)
+               LOAD_CONST               7 (('fg_color',))
+               CALL_KW                  1
+               POP_TOP
+
+ 276           LOAD_GLOBAL             28 (psutil)
+               LOAD_ATTR               30 (net_io_counters)
+               PUSH_NULL
+               CALL                     0
+               LOAD_FAST                0 (self)
+               STORE_ATTR              16 (last_net)
+
+ 277           LOAD_GLOBAL             34 (time)
+               LOAD_ATTR               34 (time)
+               PUSH_NULL
+               CALL                     0
+               LOAD_FAST                0 (self)
+               STORE_ATTR              18 (last_net_time)
+
+ 279           LOAD_FAST                0 (self)
+               LOAD_ATTR               39 (grid_columnconfigure + NULL|self)
+               LOAD_CONST               8 (1)
+               LOAD_CONST               8 (1)
+               LOAD_CONST               9 (('weight',))
+               CALL_KW                  2
+               POP_TOP
+
+ 280           LOAD_FAST                0 (self)
+               LOAD_ATTR               41 (grid_rowconfigure + NULL|self)
+               LOAD_CONST              10 (0)
+               LOAD_CONST               8 (1)
+               LOAD_CONST               9 (('weight',))
+               CALL_KW                  2
+               POP_TOP
+
+ 282           LOAD_FAST                0 (self)
+               LOAD_ATTR               43 (build_sidebar + NULL|self)
+               CALL                     0
+               POP_TOP
+
+ 283           LOAD_FAST                0 (self)
+               LOAD_ATTR               45 (build_pages + NULL|self)
+               CALL                     0
+               POP_TOP
+
+ 284           LOAD_FAST                0 (self)
+               LOAD_ATTR               47 (select_tab + NULL|self)
+               LOAD_CONST              11 ('processes')
+               CALL                     1
+               POP_TOP
+
+ 286           LOAD_FAST                0 (self)
+               LOAD_ATTR               49 (update_live_metrics + NULL|self)
+               CALL                     0
+               POP_TOP
+
+ 287           LOAD_FAST                0 (self)
+               LOAD_ATTR               51 (update_processes + NULL|self)
+               CALL                     0
+               POP_TOP
+
+ 288           LOAD_FAST                0 (self)
+               LOAD_ATTR               53 (update_users + NULL|self)
+               CALL                     0
+               POP_TOP
+               RETURN_CONST             0 (None)
+
+Disassembly of <code object build_sidebar at 0x000001A6612156D0, file "system_monitor.py", line 290>:
+  --           MAKE_CELL                0 (self)
+
+ 290           RESUME                   0
+
+ 291           LOAD_GLOBAL              0 (ctk)
+               LOAD_ATTR                2 (CTkFrame)
+               PUSH_NULL
+               LOAD_DEREF               0 (self)
+               LOAD_CONST               1 (215)
+               LOAD_CONST               2 (0)
+               LOAD_GLOBAL              4 (WIN11_SIDEBAR)
+               LOAD_CONST               3 (('width', 'corner_radius', 'fg_color'))
+               CALL_KW                  4
+               LOAD_DEREF               0 (self)
+               STORE_ATTR               3 (sidebar)
+
+ 292           LOAD_DEREF               0 (self)
+               LOAD_ATTR                6 (sidebar)
+               LOAD_ATTR                9 (grid + NULL|self)
+               LOAD_CONST               2 (0)
+               LOAD_CONST               2 (0)
+               LOAD_CONST               4 ('nsew')
+               LOAD_CONST               5 (('row', 'column', 'sticky'))
+               CALL_KW                  3
+               POP_TOP
+
+ 293           LOAD_DEREF               0 (self)
+               LOAD_ATTR                6 (sidebar)
+               LOAD_ATTR               11 (grid_rowconfigure + NULL|self)
+               LOAD_CONST               6 (7)
+               LOAD_CONST               7 (1)
+               LOAD_CONST               8 (('weight',))
+               CALL_KW                  2
+               POP_TOP
+
+ 295           LOAD_GLOBAL              0 (ctk)
+               LOAD_ATTR               12 (CTkLabel)
+               PUSH_NULL
+
+ 296           LOAD_DEREF               0 (self)
+               LOAD_ATTR                6 (sidebar)
+               LOAD_CONST               9 ('System Informer')
+               LOAD_CONST              10 (('Segoe UI Variable Display', 18, 'bold'))
+
+ 297           LOAD_GLOBAL             14 (WIN11_TEXT)
+
+ 295           LOAD_CONST              11 (('text', 'font', 'text_color'))
+               CALL_KW                  4
+               STORE_FAST               1 (title_lbl)
+
+ 299           LOAD_FAST                1 (title_lbl)
+               LOAD_ATTR                9 (grid + NULL|self)
+               LOAD_CONST               2 (0)
+               LOAD_CONST               2 (0)
+               LOAD_CONST              12 (20)
+               LOAD_CONST              13 ((22, 4))
+               LOAD_CONST              14 ('w')
+               LOAD_CONST              15 (('row', 'column', 'padx', 'pady', 'sticky'))
+               CALL_KW                  5
+               POP_TOP
+
+ 301           LOAD_DEREF               0 (self)
+               LOAD_ATTR               16 (debug_enabled)
+               TO_BOOL
+               POP_JUMP_IF_FALSE        2 (to L1)
+               LOAD_CONST              16 ('● SeDebugPrivilege')
+               JUMP_FORWARD             1 (to L2)
+       L1:     LOAD_CONST              17 ('● Standard Mode')
+       L2:     STORE_FAST               2 (badge_text)
+
+ 302           LOAD_DEREF               0 (self)
+               LOAD_ATTR               16 (debug_enabled)
+               TO_BOOL
+               POP_JUMP_IF_FALSE        2 (to L3)
+               LOAD_CONST              18 ('#4CC2FF')
+               JUMP_FORWARD             1 (to L4)
+       L3:     LOAD_CONST              19 ('#FCE100')
+       L4:     STORE_FAST               3 (badge_col)
+
+ 303           LOAD_GLOBAL              0 (ctk)
+               LOAD_ATTR               12 (CTkLabel)
+               PUSH_NULL
+               LOAD_DEREF               0 (self)
+               LOAD_ATTR                6 (sidebar)
+               LOAD_FAST                2 (badge_text)
+               LOAD_CONST              20 (('Segoe UI', 11, 'bold'))
+               LOAD_FAST                3 (badge_col)
+               LOAD_CONST              11 (('text', 'font', 'text_color'))
+               CALL_KW                  4
+               STORE_FAST               4 (badge_lbl)
+
+ 304           LOAD_FAST                4 (badge_lbl)
+               LOAD_ATTR                9 (grid + NULL|self)
+               LOAD_CONST               7 (1)
+               LOAD_CONST               2 (0)
+               LOAD_CONST              12 (20)
+               LOAD_CONST              21 ((0, 20))
+               LOAD_CONST              14 ('w')
+               LOAD_CONST              15 (('row', 'column', 'padx', 'pady', 'sticky'))
+               CALL_KW                  5
+               POP_TOP
+
+ 306           BUILD_MAP                0
+               LOAD_DEREF               0 (self)
+               STORE_ATTR               9 (nav_buttons)
+
+ 307           BUILD_LIST               0
+               LOAD_CONST              22 ((('processes', '⊞   Processes'), ('performance', '∿   Performance & Temps'), ('users', '☺   Users'), ('system', 'ⓘ   System Info')))
+               LIST_EXTEND              1
+               STORE_FAST               5 (nav_items)
+
+ 314           LOAD_GLOBAL             21 (enumerate + NULL)
+               LOAD_FAST                5 (nav_items)
+               LOAD_CONST              23 (2)
+               LOAD_CONST              24 (('start',))
+               CALL_KW                  2
+               GET_ITER
+       L5:     FOR_ITER                92 (to L6)
+               UNPACK_SEQUENCE          2
+               STORE_FAST               6 (idx)
+               UNPACK_SEQUENCE          2
+               STORE_FAST_STORE_FAST  120 (key, label)
+
+ 315           LOAD_GLOBAL              0 (ctk)
+               LOAD_ATTR               22 (CTkButton)
+               PUSH_NULL
+
+ 316           LOAD_DEREF               0 (self)
+               LOAD_ATTR                6 (sidebar)
+               LOAD_FAST                8 (label)
+               LOAD_CONST              14 ('w')
+               LOAD_CONST              25 (38)
+               LOAD_CONST              26 (8)
+
+ 317           LOAD_CONST              27 (('Segoe UI', 13))
+               LOAD_CONST              28 ('transparent')
+               LOAD_GLOBAL             14 (WIN11_TEXT)
+
+ 318           LOAD_CONST              29 ('#2D2D2D')
+               LOAD_FAST                7 (key)
+               BUILD_TUPLE              1
+               LOAD_FAST                0 (self)
+               BUILD_TUPLE              1
+               LOAD_CONST              30 (<code object <lambda> at 0x000001A6610ECC60, file "system_monitor.py", line 318>)
+               MAKE_FUNCTION
+               SET_FUNCTION_ATTRIBUTE   8 (closure)
+               SET_FUNCTION_ATTRIBUTE   1 (defaults)
+
+ 315           LOAD_CONST              31 (('text', 'anchor', 'height', 'corner_radius', 'font', 'fg_color', 'text_color', 'hover_color', 'command'))
+               CALL_KW                 10
+               STORE_FAST               9 (btn)
+
+ 320           LOAD_FAST                9 (btn)
+               LOAD_ATTR                9 (grid + NULL|self)
+               LOAD_FAST                6 (idx)
+               LOAD_CONST               2 (0)
+               LOAD_CONST              32 (12)
+               LOAD_CONST              33 (4)
+               LOAD_CONST              34 ('ew')
+               LOAD_CONST              15 (('row', 'column', 'padx', 'pady', 'sticky'))
+               CALL_KW                  5
+               POP_TOP
+
+ 321           LOAD_FAST                9 (btn)
+               LOAD_DEREF               0 (self)
+               LOAD_ATTR               18 (nav_buttons)
+               LOAD_FAST                7 (key)
+               STORE_SUBSCR
+               JUMP_BACKWARD           94 (to L5)
+
+ 314   L6:     END_FOR
+               POP_TOP
+               RETURN_CONST             0 (None)
+
+Disassembly of <code object <lambda> at 0x000001A6610ECC60, file "system_monitor.py", line 318>:
+  --           COPY_FREE_VARS           1
+
+ 318           RESUME                   0
+               LOAD_DEREF               1 (self)
+               LOAD_ATTR                1 (select_tab + NULL|self)
+               LOAD_FAST                0 (k)
+               CALL                     1
+               RETURN_VALUE
+
+Disassembly of <code object build_pages at 0x000001A66123FA80, file "system_monitor.py", line 323>:
+  --           MAKE_CELL                0 (self)
+
+ 323           RESUME                   0
+
+ 324           BUILD_MAP                0
+               LOAD_DEREF               0 (self)
+               STORE_ATTR               0 (pages)
+
+ 327           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR                4 (CTkFrame)
+               PUSH_NULL
+               LOAD_DEREF               0 (self)
+               LOAD_CONST               1 ('transparent')
+               LOAD_CONST               2 (('fg_color',))
+               CALL_KW                  2
+               STORE_FAST               1 (proc_page)
+
+ 328           LOAD_FAST                1 (proc_page)
+               LOAD_ATTR                7 (grid_columnconfigure + NULL|self)
+               LOAD_CONST               3 (0)
+               LOAD_CONST               4 (1)
+               LOAD_CONST               5 (('weight',))
+               CALL_KW                  2
+               POP_TOP
+
+ 329           LOAD_FAST                1 (proc_page)
+               LOAD_ATTR                9 (grid_rowconfigure + NULL|self)
+               LOAD_CONST               6 (2)
+               LOAD_CONST               4 (1)
+               LOAD_CONST               5 (('weight',))
+               CALL_KW                  2
+               POP_TOP
+
+ 330           LOAD_FAST                1 (proc_page)
+               LOAD_DEREF               0 (self)
+               LOAD_ATTR                0 (pages)
+               LOAD_CONST               7 ('processes')
+               STORE_SUBSCR
+
+ 332           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               10 (CTkLabel)
+               PUSH_NULL
+               LOAD_FAST                1 (proc_page)
+               LOAD_CONST               8 ('Processes')
+               LOAD_CONST               9 (('Segoe UI Variable Display', 24, 'bold'))
+               LOAD_GLOBAL             12 (WIN11_TEXT)
+               LOAD_CONST              10 (('text', 'font', 'text_color'))
+               CALL_KW                  4
+               STORE_FAST               2 (header)
+
+ 333           LOAD_FAST                2 (header)
+               LOAD_ATTR               15 (grid + NULL|self)
+               LOAD_CONST               3 (0)
+               LOAD_CONST               3 (0)
+               LOAD_CONST              11 (24)
+               LOAD_CONST              12 ((20, 10))
+               LOAD_CONST              13 ('w')
+               LOAD_CONST              14 (('row', 'column', 'padx', 'pady', 'sticky'))
+               CALL_KW                  5
+               POP_TOP
+
+ 335           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR                4 (CTkFrame)
+               PUSH_NULL
+               LOAD_FAST                1 (proc_page)
+               LOAD_CONST               1 ('transparent')
+               LOAD_CONST               2 (('fg_color',))
+               CALL_KW                  2
+               STORE_FAST               3 (toolbar)
+
+ 336           LOAD_FAST                3 (toolbar)
+               LOAD_ATTR               15 (grid + NULL|self)
+               LOAD_CONST               4 (1)
+               LOAD_CONST               3 (0)
+               LOAD_CONST              11 (24)
+               LOAD_CONST              15 ((0, 10))
+               LOAD_CONST              16 ('ew')
+               LOAD_CONST              14 (('row', 'column', 'padx', 'pady', 'sticky'))
+               CALL_KW                  5
+               POP_TOP
+
+ 337           LOAD_FAST                3 (toolbar)
+               LOAD_ATTR                7 (grid_columnconfigure + NULL|self)
+               LOAD_CONST               3 (0)
+               LOAD_CONST               4 (1)
+               LOAD_CONST               5 (('weight',))
+               CALL_KW                  2
+               POP_TOP
+
+ 339           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               16 (StringVar)
+               PUSH_NULL
+               CALL                     0
+               LOAD_DEREF               0 (self)
+               STORE_ATTR               9 (search_var)
+
+ 340           LOAD_DEREF               0 (self)
+               LOAD_ATTR               18 (search_var)
+               LOAD_ATTR               21 (trace_add + NULL|self)
+               LOAD_CONST              17 ('write')
+               LOAD_FAST                0 (self)
+               BUILD_TUPLE              1
+               LOAD_CONST              18 (<code object <lambda> at 0x000001A6610EEF10, file "system_monitor.py", line 340>)
+               MAKE_FUNCTION
+               SET_FUNCTION_ATTRIBUTE   8 (closure)
+               CALL                     2
+               POP_TOP
+
+ 341           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               22 (CTkEntry)
+               PUSH_NULL
+
+ 342           LOAD_FAST                3 (toolbar)
+               LOAD_DEREF               0 (self)
+               LOAD_ATTR               18 (search_var)
+               LOAD_CONST              19 ('Type a name or PID to search...')
+
+ 343           LOAD_CONST              20 (34)
+               LOAD_CONST              21 (8)
+               LOAD_GLOBAL             24 (WIN11_CARD)
+               LOAD_GLOBAL             26 (WIN11_CARD_BORDER)
+
+ 341           LOAD_CONST              22 (('textvariable', 'placeholder_text', 'height', 'corner_radius', 'fg_color', 'border_color'))
+               CALL_KW                  7
+               STORE_FAST               4 (search_box)
+
+ 345           LOAD_FAST                4 (search_box)
+               LOAD_ATTR               15 (grid + NULL|self)
+               LOAD_CONST               3 (0)
+               LOAD_CONST               3 (0)
+               LOAD_CONST              15 ((0, 10))
+               LOAD_CONST              16 ('ew')
+               LOAD_CONST              23 (('row', 'column', 'padx', 'sticky'))
+               CALL_KW                  4
+               POP_TOP
+
+ 347           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               28 (CTkButton)
+               PUSH_NULL
+
+ 348           LOAD_FAST                3 (toolbar)
+               LOAD_CONST              24 ('Refresh')
+               LOAD_CONST              25 (100)
+               LOAD_CONST              20 (34)
+               LOAD_CONST              21 (8)
+
+ 349           LOAD_GLOBAL             30 (WIN11_ACCENT)
+               LOAD_GLOBAL             32 (WIN11_ACCENT_HOVER)
+               LOAD_DEREF               0 (self)
+               LOAD_ATTR               34 (update_processes)
+
+ 347           LOAD_CONST              26 (('text', 'width', 'height', 'corner_radius', 'fg_color', 'hover_color', 'command'))
+               CALL_KW                  8
+               STORE_FAST               5 (refresh_btn)
+
+ 351           LOAD_FAST                5 (refresh_btn)
+               LOAD_ATTR               15 (grid + NULL|self)
+               LOAD_CONST               3 (0)
+               LOAD_CONST               4 (1)
+               LOAD_CONST              27 (('row', 'column'))
+               CALL_KW                  2
+               POP_TOP
+
+ 353           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               36 (CTkScrollableFrame)
+               PUSH_NULL
+
+ 354           LOAD_FAST                1 (proc_page)
+               LOAD_CONST              28 (12)
+               LOAD_GLOBAL             24 (WIN11_CARD)
+               LOAD_CONST               4 (1)
+               LOAD_GLOBAL             26 (WIN11_CARD_BORDER)
+
+ 353           LOAD_CONST              29 (('corner_radius', 'fg_color', 'border_width', 'border_color'))
+               CALL_KW                  5
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              19 (proc_list)
+
+ 356           LOAD_DEREF               0 (self)
+               LOAD_ATTR               38 (proc_list)
+               LOAD_ATTR               15 (grid + NULL|self)
+               LOAD_CONST               6 (2)
+               LOAD_CONST               3 (0)
+               LOAD_CONST              11 (24)
+               LOAD_CONST              30 ((0, 20))
+               LOAD_CONST              31 ('nsew')
+               LOAD_CONST              14 (('row', 'column', 'padx', 'pady', 'sticky'))
+               CALL_KW                  5
+               POP_TOP
+
+ 359           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR                4 (CTkFrame)
+               PUSH_NULL
+               LOAD_DEREF               0 (self)
+               LOAD_CONST               1 ('transparent')
+               LOAD_CONST               2 (('fg_color',))
+               CALL_KW                  2
+               STORE_FAST               6 (perf_page)
+
+ 360           LOAD_FAST                6 (perf_page)
+               LOAD_ATTR                7 (grid_columnconfigure + NULL|self)
+               LOAD_CONST              32 ((0, 1))
+               LOAD_CONST               4 (1)
+               LOAD_CONST               5 (('weight',))
+               CALL_KW                  2
+               POP_TOP
+
+ 361           LOAD_FAST                6 (perf_page)
+               LOAD_DEREF               0 (self)
+               LOAD_ATTR                0 (pages)
+               LOAD_CONST              33 ('performance')
+               STORE_SUBSCR
+
+ 363           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               10 (CTkLabel)
+               PUSH_NULL
+               LOAD_FAST                6 (perf_page)
+               LOAD_CONST              34 ('Performance & Temperatures')
+               LOAD_CONST               9 (('Segoe UI Variable Display', 24, 'bold'))
+               LOAD_GLOBAL             12 (WIN11_TEXT)
+               LOAD_CONST              10 (('text', 'font', 'text_color'))
+               CALL_KW                  4
+               STORE_FAST               7 (perf_header)
+
+ 364           LOAD_FAST                7 (perf_header)
+               LOAD_ATTR               15 (grid + NULL|self)
+               LOAD_CONST               3 (0)
+               LOAD_CONST               3 (0)
+               LOAD_CONST               6 (2)
+               LOAD_CONST              11 (24)
+               LOAD_CONST              35 ((20, 14))
+               LOAD_CONST              13 ('w')
+               LOAD_CONST              36 (('row', 'column', 'columnspan', 'padx', 'pady', 'sticky'))
+               CALL_KW                  6
+               POP_TOP
+
+ 366           LOAD_DEREF               0 (self)
+               LOAD_ATTR               41 (create_metric_card + NULL|self)
+               LOAD_FAST                6 (perf_page)
+               LOAD_CONST              37 ('CPU Utilization')
+               LOAD_CONST               4 (1)
+               LOAD_CONST               3 (0)
+               CALL                     4
+               UNPACK_SEQUENCE          3
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              21 (cpu_card)
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              22 (cpu_val_lbl)
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              23 (cpu_bar)
+
+ 367           LOAD_DEREF               0 (self)
+               LOAD_ATTR               41 (create_metric_card + NULL|self)
+               LOAD_FAST                6 (perf_page)
+               LOAD_CONST              38 ('Memory (RAM)')
+               LOAD_CONST               4 (1)
+               LOAD_CONST               4 (1)
+               CALL                     4
+               UNPACK_SEQUENCE          3
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              24 (ram_card)
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              25 (ram_val_lbl)
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              26 (ram_bar)
+
+ 368           LOAD_DEREF               0 (self)
+               LOAD_ATTR               41 (create_metric_card + NULL|self)
+               LOAD_FAST                6 (perf_page)
+               LOAD_CONST              39 ('Primary Disk (C:)')
+               LOAD_CONST               6 (2)
+               LOAD_CONST               3 (0)
+               CALL                     4
+               UNPACK_SEQUENCE          3
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              27 (disk_card)
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              28 (disk_val_lbl)
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              29 (disk_bar)
+
+ 369           LOAD_DEREF               0 (self)
+               LOAD_ATTR               41 (create_metric_card + NULL|self)
+               LOAD_FAST                6 (perf_page)
+               LOAD_CONST              40 ('Network Throughput')
+               LOAD_CONST               6 (2)
+               LOAD_CONST               4 (1)
+               CALL                     4
+               UNPACK_SEQUENCE          3
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              30 (net_card)
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              31 (net_val_lbl)
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              32 (net_bar)
+
+ 371           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR                4 (CTkFrame)
+               PUSH_NULL
+               LOAD_FAST                6 (perf_page)
+               LOAD_CONST              28 (12)
+               LOAD_GLOBAL             24 (WIN11_CARD)
+               LOAD_CONST               4 (1)
+               LOAD_GLOBAL             26 (WIN11_CARD_BORDER)
+               LOAD_CONST              29 (('corner_radius', 'fg_color', 'border_width', 'border_color'))
+               CALL_KW                  5
+               STORE_FAST               8 (temp_card)
+
+ 372           LOAD_FAST                8 (temp_card)
+               LOAD_ATTR               15 (grid + NULL|self)
+               LOAD_CONST              41 (3)
+               LOAD_CONST               3 (0)
+               LOAD_CONST               6 (2)
+               LOAD_CONST              11 (24)
+               LOAD_CONST              42 (10)
+               LOAD_CONST              16 ('ew')
+               LOAD_CONST              36 (('row', 'column', 'columnspan', 'padx', 'pady', 'sticky'))
+               CALL_KW                  6
+               POP_TOP
+
+ 374           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR                4 (CTkFrame)
+               PUSH_NULL
+               LOAD_FAST                8 (temp_card)
+               LOAD_CONST               1 ('transparent')
+               LOAD_CONST               2 (('fg_color',))
+               CALL_KW                  2
+               STORE_FAST               9 (temp_top)
+
+ 375           LOAD_FAST                9 (temp_top)
+               LOAD_ATTR               67 (pack + NULL|self)
+               LOAD_CONST              43 ('x')
+               LOAD_CONST              44 (16)
+               LOAD_CONST              45 ((12, 6))
+               LOAD_CONST              46 (('fill', 'padx', 'pady'))
+               CALL_KW                  3
+               POP_TOP
+
+ 376           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               10 (CTkLabel)
+               PUSH_NULL
+               LOAD_FAST                9 (temp_top)
+               LOAD_CONST              47 ('Hardware Thermal Sensors')
+               LOAD_CONST              48 (('Segoe UI', 15, 'bold'))
+               LOAD_GLOBAL             12 (WIN11_TEXT)
+               LOAD_CONST              10 (('text', 'font', 'text_color'))
+               CALL_KW                  4
+               LOAD_ATTR               67 (pack + NULL|self)
+               LOAD_CONST              49 ('left')
+               LOAD_CONST              50 (('side',))
+               CALL_KW                  1
+               POP_TOP
+
+ 377           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               28 (CTkButton)
+               PUSH_NULL
+
+ 378           LOAD_FAST                9 (temp_top)
+               LOAD_CONST              51 ('Scan Sensors')
+               LOAD_CONST              52 (110)
+               LOAD_CONST              53 (28)
+               LOAD_CONST              54 (6)
+
+ 379           LOAD_GLOBAL             30 (WIN11_ACCENT)
+               LOAD_GLOBAL             32 (WIN11_ACCENT_HOVER)
+               LOAD_DEREF               0 (self)
+               LOAD_ATTR               68 (refresh_temperatures)
+
+ 377           LOAD_CONST              26 (('text', 'width', 'height', 'corner_radius', 'fg_color', 'hover_color', 'command'))
+               CALL_KW                  8
+
+ 380           LOAD_ATTR               67 (pack + NULL|self)
+               LOAD_CONST              55 ('right')
+               LOAD_CONST              50 (('side',))
+               CALL_KW                  1
+               POP_TOP
+
+ 382           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR                4 (CTkFrame)
+               PUSH_NULL
+               LOAD_FAST                8 (temp_card)
+               LOAD_CONST               1 ('transparent')
+               LOAD_CONST               2 (('fg_color',))
+               CALL_KW                  2
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              35 (temp_container)
+
+ 383           LOAD_DEREF               0 (self)
+               LOAD_ATTR               70 (temp_container)
+               LOAD_ATTR               67 (pack + NULL|self)
+               LOAD_CONST              43 ('x')
+               LOAD_CONST              44 (16)
+               LOAD_CONST              56 ((0, 14))
+               LOAD_CONST              46 (('fill', 'padx', 'pady'))
+               CALL_KW                  3
+               POP_TOP
+
+ 384           LOAD_DEREF               0 (self)
+               LOAD_ATTR               69 (refresh_temperatures + NULL|self)
+               CALL                     0
+               POP_TOP
+
+ 387           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR                4 (CTkFrame)
+               PUSH_NULL
+               LOAD_DEREF               0 (self)
+               LOAD_CONST               1 ('transparent')
+               LOAD_CONST               2 (('fg_color',))
+               CALL_KW                  2
+               STORE_FAST              10 (users_page)
+
+ 388           LOAD_FAST               10 (users_page)
+               LOAD_ATTR                7 (grid_columnconfigure + NULL|self)
+               LOAD_CONST               3 (0)
+               LOAD_CONST               4 (1)
+               LOAD_CONST               5 (('weight',))
+               CALL_KW                  2
+               POP_TOP
+
+ 389           LOAD_FAST               10 (users_page)
+               LOAD_ATTR                9 (grid_rowconfigure + NULL|self)
+               LOAD_CONST               4 (1)
+               LOAD_CONST               4 (1)
+               LOAD_CONST               5 (('weight',))
+               CALL_KW                  2
+               POP_TOP
+
+ 390           LOAD_FAST               10 (users_page)
+               LOAD_DEREF               0 (self)
+               LOAD_ATTR                0 (pages)
+               LOAD_CONST              57 ('users')
+               STORE_SUBSCR
+
+ 392           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR                4 (CTkFrame)
+               PUSH_NULL
+               LOAD_FAST               10 (users_page)
+               LOAD_CONST               1 ('transparent')
+               LOAD_CONST               2 (('fg_color',))
+               CALL_KW                  2
+               STORE_FAST              11 (users_top)
+
+ 393           LOAD_FAST               11 (users_top)
+               LOAD_ATTR               15 (grid + NULL|self)
+               LOAD_CONST               3 (0)
+               LOAD_CONST               3 (0)
+               LOAD_CONST              11 (24)
+               LOAD_CONST              58 ((20, 12))
+               LOAD_CONST              16 ('ew')
+               LOAD_CONST              14 (('row', 'column', 'padx', 'pady', 'sticky'))
+               CALL_KW                  5
+               POP_TOP
+
+ 394           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               10 (CTkLabel)
+               PUSH_NULL
+               LOAD_FAST               11 (users_top)
+               LOAD_CONST              59 ('Users')
+               LOAD_CONST               9 (('Segoe UI Variable Display', 24, 'bold'))
+               LOAD_GLOBAL             12 (WIN11_TEXT)
+               LOAD_CONST              10 (('text', 'font', 'text_color'))
+               CALL_KW                  4
+               LOAD_ATTR               67 (pack + NULL|self)
+               LOAD_CONST              49 ('left')
+               LOAD_CONST              50 (('side',))
+               CALL_KW                  1
+               POP_TOP
+
+ 395           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               28 (CTkButton)
+               PUSH_NULL
+
+ 396           LOAD_FAST               11 (users_top)
+               LOAD_CONST              60 ('Refresh Users')
+               LOAD_CONST              61 (120)
+               LOAD_CONST              62 (32)
+               LOAD_CONST              21 (8)
+
+ 397           LOAD_GLOBAL             30 (WIN11_ACCENT)
+               LOAD_GLOBAL             32 (WIN11_ACCENT_HOVER)
+               LOAD_DEREF               0 (self)
+               LOAD_ATTR               72 (update_users)
+
+ 395           LOAD_CONST              26 (('text', 'width', 'height', 'corner_radius', 'fg_color', 'hover_color', 'command'))
+               CALL_KW                  8
+
+ 398           LOAD_ATTR               67 (pack + NULL|self)
+               LOAD_CONST              55 ('right')
+               LOAD_CONST              50 (('side',))
+               CALL_KW                  1
+               POP_TOP
+
+ 400           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               36 (CTkScrollableFrame)
+               PUSH_NULL
+
+ 401           LOAD_FAST               10 (users_page)
+               LOAD_CONST              28 (12)
+               LOAD_GLOBAL             24 (WIN11_CARD)
+               LOAD_CONST               4 (1)
+               LOAD_GLOBAL             26 (WIN11_CARD_BORDER)
+
+ 400           LOAD_CONST              29 (('corner_radius', 'fg_color', 'border_width', 'border_color'))
+               CALL_KW                  5
+               LOAD_DEREF               0 (self)
+               STORE_ATTR              37 (users_list)
+
+ 403           LOAD_DEREF               0 (self)
+               LOAD_ATTR               74 (users_list)
+               LOAD_ATTR               15 (grid + NULL|self)
+               LOAD_CONST               4 (1)
+               LOAD_CONST               3 (0)
+               LOAD_CONST              11 (24)
+               LOAD_CONST              30 ((0, 20))
+               LOAD_CONST              31 ('nsew')
+               LOAD_CONST              14 (('row', 'column', 'padx', 'pady', 'sticky'))
+               CALL_KW                  5
+               POP_TOP
+
+ 406           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR                4 (CTkFrame)
+               PUSH_NULL
+               LOAD_DEREF               0 (self)
+               LOAD_CONST               1 ('transparent')
+               LOAD_CONST               2 (('fg_color',))
+               CALL_KW                  2
+               STORE_FAST              12 (sys_page)
+
+ 407           LOAD_FAST               12 (sys_page)
+               LOAD_ATTR                7 (grid_columnconfigure + NULL|self)
+               LOAD_CONST               3 (0)
+               LOAD_CONST               4 (1)
+               LOAD_CONST               5 (('weight',))
+               CALL_KW                  2
+               POP_TOP
+
+ 408           LOAD_FAST               12 (sys_page)
+               LOAD_DEREF               0 (self)
+               LOAD_ATTR                0 (pages)
+               LOAD_CONST              63 ('system')
+               STORE_SUBSCR
+
+ 410           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               10 (CTkLabel)
+               PUSH_NULL
+               LOAD_FAST               12 (sys_page)
+               LOAD_CONST              64 ('System & Security Details')
+               LOAD_CONST               9 (('Segoe UI Variable Display', 24, 'bold'))
+               LOAD_GLOBAL             12 (WIN11_TEXT)
+               LOAD_CONST              10 (('text', 'font', 'text_color'))
+               CALL_KW                  4
+               STORE_FAST              13 (sys_header)
+
+ 411           LOAD_FAST               13 (sys_header)
+               LOAD_ATTR               15 (grid + NULL|self)
+               LOAD_CONST               3 (0)
+               LOAD_CONST               3 (0)
+               LOAD_CONST              11 (24)
+               LOAD_CONST              35 ((20, 14))
+               LOAD_CONST              13 ('w')
+               LOAD_CONST              14 (('row', 'column', 'padx', 'pady', 'sticky'))
+               CALL_KW                  5
+               POP_TOP
+
+ 413           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR                4 (CTkFrame)
+               PUSH_NULL
+               LOAD_FAST               12 (sys_page)
+               LOAD_CONST              28 (12)
+               LOAD_GLOBAL             24 (WIN11_CARD)
+               LOAD_CONST               4 (1)
+               LOAD_GLOBAL             26 (WIN11_CARD_BORDER)
+               LOAD_CONST              29 (('corner_radius', 'fg_color', 'border_width', 'border_color'))
+               CALL_KW                  5
+               STORE_FAST              14 (sys_card)
+
+ 414           LOAD_FAST               14 (sys_card)
+               LOAD_ATTR               15 (grid + NULL|self)
+               LOAD_CONST               4 (1)
+               LOAD_CONST               3 (0)
+               LOAD_CONST              11 (24)
+               LOAD_CONST              54 (6)
+               LOAD_CONST              16 ('ew')
+               LOAD_CONST              14 (('row', 'column', 'padx', 'pady', 'sticky'))
+               CALL_KW                  5
+               POP_TOP
+
+ 416           LOAD_GLOBAL             76 (time)
+               LOAD_ATTR               78 (strftime)
+               PUSH_NULL
+               LOAD_CONST              65 ('%Y-%m-%d %H:%M:%S')
+               LOAD_GLOBAL             76 (time)
+               LOAD_ATTR               80 (localtime)
+               PUSH_NULL
+               LOAD_GLOBAL             82 (psutil)
+               LOAD_ATTR               84 (boot_time)
+               PUSH_NULL
+               CALL                     0
+               CALL                     1
+               CALL                     2
+               STORE_FAST              15 (boot_time)
+
+ 418           LOAD_CONST              66 ('Elevation Level')
+               LOAD_GLOBAL             87 (is_admin + NULL)
+               CALL                     0
+               TO_BOOL
+               POP_JUMP_IF_FALSE        2 (to L1)
+               LOAD_CONST              67 ('Administrator (UAC Elevated)')
+               JUMP_FORWARD             1 (to L2)
+       L1:     LOAD_CONST              68 ('Standard User')
+       L2:     BUILD_TUPLE              2
+
+ 419           LOAD_CONST              69 ('Debug Token')
+               LOAD_DEREF               0 (self)
+               LOAD_ATTR               88 (debug_enabled)
+               TO_BOOL
+               POP_JUMP_IF_FALSE        2 (to L3)
+               LOAD_CONST              70 ('SeDebugPrivilege Enabled')
+               JUMP_FORWARD             1 (to L4)
+       L3:     LOAD_CONST              71 ('Not Available')
+       L4:     BUILD_TUPLE              2
+
+ 420           LOAD_CONST              72 ('Logical Processors')
+               LOAD_GLOBAL             82 (psutil)
+               LOAD_ATTR               90 (cpu_count)
+               PUSH_NULL
+               LOAD_CONST              73 (True)
+               LOAD_CONST              74 (('logical',))
+               CALL_KW                  1
+               FORMAT_SIMPLE
+               LOAD_CONST              75 (' Threads (')
+               LOAD_GLOBAL             82 (psutil)
+               LOAD_ATTR               90 (cpu_count)
+               PUSH_NULL
+               LOAD_CONST              76 (False)
+               LOAD_CONST              74 (('logical',))
+               CALL_KW                  1
+               FORMAT_SIMPLE
+               LOAD_CONST              77 (' Physical Cores)')
+               BUILD_STRING             4
+               BUILD_TUPLE              2
+
+ 421           LOAD_CONST              78 ('Total Physical RAM')
+               LOAD_GLOBAL             82 (psutil)
+               LOAD_ATTR               92 (virtual_memory)
+               PUSH_NULL
+               CALL                     0
+               LOAD_ATTR               94 (total)
+               LOAD_CONST              79 (1073741824)
+               BINARY_OP               11 (/)
+               LOAD_CONST              80 ('.2f')
+               FORMAT_WITH_SPEC
+               LOAD_CONST              81 (' GB')
+               BUILD_STRING             2
+               BUILD_TUPLE              2
+
+ 422           LOAD_CONST              82 ('System Boot Time')
+               LOAD_FAST               15 (boot_time)
+               BUILD_TUPLE              2
+
+ 417           BUILD_LIST               5
+               STORE_FAST              16 (info_lines)
+
+ 424           LOAD_FAST               16 (info_lines)
+               GET_ITER
+       L5:     FOR_ITER               124 (to L6)
+               UNPACK_SEQUENCE          2
+               STORE_FAST              17 (k)
+               STORE_FAST              18 (v)
+
+ 425           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR                4 (CTkFrame)
+               PUSH_NULL
+               LOAD_FAST               14 (sys_card)
+               LOAD_CONST               1 ('transparent')
+               LOAD_CONST               2 (('fg_color',))
+               CALL_KW                  2
+               STORE_FAST              19 (row)
+
+ 426           LOAD_FAST               19 (row)
+               LOAD_ATTR               67 (pack + NULL|self)
+               LOAD_CONST              43 ('x')
+               LOAD_CONST              83 (18)
+               LOAD_CONST              21 (8)
+               LOAD_CONST              46 (('fill', 'padx', 'pady'))
+               CALL_KW                  3
+               POP_TOP
+
+ 427           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               10 (CTkLabel)
+               PUSH_NULL
+               LOAD_FAST               19 (row)
+               LOAD_FAST               17 (k)
+               LOAD_CONST              84 (('Segoe UI', 13))
+               LOAD_GLOBAL             96 (WIN11_SUBTEXT)
+               LOAD_CONST              10 (('text', 'font', 'text_color'))
+               CALL_KW                  4
+               LOAD_ATTR               67 (pack + NULL|self)
+               LOAD_CONST              49 ('left')
+               LOAD_CONST              50 (('side',))
+               CALL_KW                  1
+               POP_TOP
+
+ 428           LOAD_GLOBAL              2 (ctk)
+               LOAD_ATTR               10 (CTkLabel)
+               PUSH_NULL
+               LOAD_FAST               19 (row)
+               LOAD_FAST               18 (v)
+               LOAD_CONST              85 (('Segoe UI', 13, 'bold'))
+               LOAD_GLOBAL             12 (WIN11_TEXT)
+               LOAD_CONST              10 (('text', 'font', 'text_color'))
+               CALL_KW                  4
+               LOAD_ATTR               67 (pack + NULL|self)
+               LOAD_CONST              55 ('right')
+               LOAD_CONST              50 (('side',))
+               CALL_KW                  1
+               POP_TOP
+               JUMP_BACKWARD          126 (to L5)
+
+ 424   L6:     END_FOR
+               POP_TOP
+               RETURN_CONST             0 (None)
+
+Disassembly of <code object <lambda> at 0x000001A6610EEF10, file "system_monitor.py", line 340>:
+  --           COPY_FREE_VARS           1
+
+ 340           RESUME                   0
+               LOAD_DEREF               1 (self)
+               LOAD_ATTR                1 (update_processes + NULL|self)
+               CALL                     0
+               RETURN_VALUE
+
+Disassembly of <code object create_metric_card at 0x000001A661214BC0, file "system_monitor.py", line 430>:
+430           RESUME                   0
+
+431           LOAD_GLOBAL              0 (ctk)
+              LOAD_ATTR                2 (CTkFrame)
+              PUSH_NULL
+              LOAD_FAST                1 (parent)
+              LOAD_CONST               1 (12)
+              LOAD_GLOBAL              4 (WIN11_CARD)
+              LOAD_CONST               2 (1)
+              LOAD_GLOBAL              6 (WIN11_CARD_BORDER)
+              LOAD_CONST               3 (('corner_radius', 'fg_color', 'border_width', 'border_color'))
+              CALL_KW                  5
+              STORE_FAST               5 (card)
+
+432           LOAD_FAST                4 (c)
+              LOAD_CONST               4 (0)
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE        2 (to L1)
+              LOAD_CONST               5 (24)
+              JUMP_FORWARD             1 (to L2)
+      L1:     LOAD_CONST               6 (8)
+      L2:     STORE_FAST               6 (pad_l)
+
+433           LOAD_FAST                4 (c)
+              LOAD_CONST               4 (0)
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE        2 (to L3)
+              LOAD_CONST               6 (8)
+              JUMP_FORWARD             1 (to L4)
+      L3:     LOAD_CONST               5 (24)
+      L4:     STORE_FAST               7 (pad_r)
+
+434           LOAD_FAST                5 (card)
+              LOAD_ATTR                9 (grid + NULL|self)
+              LOAD_FAST_LOAD_FAST     52 (r, c)
+              LOAD_FAST_LOAD_FAST    103 (pad_l, pad_r)
+              BUILD_TUPLE              2
+              LOAD_CONST               6 (8)
+              LOAD_CONST               7 ('ew')
+              LOAD_CONST               8 (('row', 'column', 'padx', 'pady', 'sticky'))
+              CALL_KW                  5
+              POP_TOP
+
+436           LOAD_GLOBAL              0 (ctk)
+              LOAD_ATTR               10 (CTkLabel)
+              PUSH_NULL
+              LOAD_FAST_LOAD_FAST     82 (card, title)
+              LOAD_CONST               9 (('Segoe UI', 13))
+              LOAD_GLOBAL             12 (WIN11_SUBTEXT)
+              LOAD_CONST              10 (('text', 'font', 'text_color'))
+              CALL_KW                  4
+              LOAD_ATTR               15 (pack + NULL|self)
+              LOAD_CONST              11 ('w')
+              LOAD_CONST              12 (16)
+              LOAD_CONST              13 ((12, 2))
+              LOAD_CONST              14 (('anchor', 'padx', 'pady'))
+              CALL_KW                  3
+              POP_TOP
+
+437           LOAD_GLOBAL              0 (ctk)
+              LOAD_ATTR               10 (CTkLabel)
+              PUSH_NULL
+              LOAD_FAST                5 (card)
+              LOAD_CONST              15 ('0%')
+              LOAD_CONST              16 (('Segoe UI Variable Display', 20, 'bold'))
+              LOAD_GLOBAL             16 (WIN11_TEXT)
+              LOAD_CONST              10 (('text', 'font', 'text_color'))
+              CALL_KW                  4
+              STORE_FAST               8 (val_lbl)
+
+438           LOAD_FAST                8 (val_lbl)
+              LOAD_ATTR               15 (pack + NULL|self)
+              LOAD_CONST              11 ('w')
+              LOAD_CONST              12 (16)
+              LOAD_CONST              17 ((0, 8))
+              LOAD_CONST              14 (('anchor', 'padx', 'pady'))
+              CALL_KW                  3
+              POP_TOP
+
+440           LOAD_GLOBAL              0 (ctk)
+              LOAD_ATTR               18 (CTkProgressBar)
+              PUSH_NULL
+              LOAD_FAST                5 (card)
+              LOAD_CONST               6 (8)
+              LOAD_CONST              18 (4)
+              LOAD_GLOBAL             20 (WIN11_ACCENT)
+              LOAD_CONST              19 (('height', 'corner_radius', 'progress_color'))
+              CALL_KW                  4
+              STORE_FAST               9 (bar)
+
+441           LOAD_FAST                9 (bar)
+              LOAD_ATTR               15 (pack + NULL|self)
+              LOAD_CONST              20 ('x')
+              LOAD_CONST              12 (16)
+              LOAD_CONST              21 ((0, 14))
+              LOAD_CONST              22 (('fill', 'padx', 'pady'))
+              CALL_KW                  3
+              POP_TOP
+
+442           LOAD_FAST                9 (bar)
+              LOAD_ATTR               23 (set + NULL|self)
+              LOAD_CONST               4 (0)
+              CALL                     1
+              POP_TOP
+
+443           LOAD_FAST_LOAD_FAST     88 (card, val_lbl)
+              LOAD_FAST                9 (bar)
+              BUILD_TUPLE              3
+              RETURN_VALUE
+
+Disassembly of <code object select_tab at 0x000001A660E3B230, file "system_monitor.py", line 445>:
+445           RESUME                   0
+
+446           LOAD_FAST                0 (self)
+              LOAD_ATTR                0 (pages)
+              LOAD_ATTR                3 (items + NULL|self)
+              CALL                     0
+              GET_ITER
+      L1:     FOR_ITER               101 (to L3)
+              UNPACK_SEQUENCE          2
+              STORE_FAST_STORE_FAST   35 (k, page)
+
+447           LOAD_FAST_LOAD_FAST     33 (k, key)
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE       47 (to L2)
+
+448           LOAD_FAST                3 (page)
+              LOAD_ATTR                5 (grid + NULL|self)
+              LOAD_CONST               1 (0)
+              LOAD_CONST               2 (1)
+              LOAD_CONST               3 ('nsew')
+              LOAD_CONST               4 (('row', 'column', 'sticky'))
+              CALL_KW                  3
+              POP_TOP
+
+449           LOAD_FAST                0 (self)
+              LOAD_ATTR                6 (nav_buttons)
+              LOAD_FAST                2 (k)
+              BINARY_SUBSCR
+              LOAD_ATTR                9 (configure + NULL|self)
+              LOAD_CONST               5 ('#323232')
+              LOAD_CONST               6 (('fg_color',))
+              CALL_KW                  1
+              POP_TOP
+              JUMP_BACKWARD           57 (to L1)
+
+451   L2:     LOAD_FAST                3 (page)
+              LOAD_ATTR               11 (grid_forget + NULL|self)
+              CALL                     0
+              POP_TOP
+
+452           LOAD_FAST                0 (self)
+              LOAD_ATTR                6 (nav_buttons)
+              LOAD_FAST                2 (k)
+              BINARY_SUBSCR
+              LOAD_ATTR                9 (configure + NULL|self)
+              LOAD_CONST               7 ('transparent')
+              LOAD_CONST               6 (('fg_color',))
+              CALL_KW                  1
+              POP_TOP
+              JUMP_BACKWARD          103 (to L1)
+
+446   L3:     END_FOR
+              POP_TOP
+
+453           LOAD_FAST                1 (key)
+              LOAD_CONST               8 ('users')
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE       17 (to L4)
+
+454           LOAD_FAST                0 (self)
+              LOAD_ATTR               13 (update_users + NULL|self)
+              CALL                     0
+              POP_TOP
+              RETURN_CONST             0 (None)
+
+453   L4:     RETURN_CONST             0 (None)
+
+Disassembly of <code object update_users at 0x000001A66123EF30, file "system_monitor.py", line 456>:
+  --            MAKE_CELL                0 (self)
+
+ 456            RESUME                   0
+
+ 457            LOAD_DEREF               0 (self)
+                LOAD_ATTR                0 (users_list)
+                LOAD_ATTR                3 (winfo_children + NULL|self)
+                CALL                     0
+                GET_ITER
+        L1:     FOR_ITER                19 (to L2)
+                STORE_FAST               1 (w)
+
+ 458            LOAD_FAST                1 (w)
+                LOAD_ATTR                5 (destroy + NULL|self)
+                CALL                     0
+                POP_TOP
+                JUMP_BACKWARD           21 (to L1)
+
+ 457    L2:     END_FOR
+                POP_TOP
+
+ 459            LOAD_DEREF               0 (self)
+                LOAD_ATTR                6 (avatar_refs)
+                LOAD_ATTR                9 (clear + NULL|self)
+                CALL                     0
+                POP_TOP
+
+ 461            LOAD_GLOBAL             11 (get_active_sessions + NULL)
+                CALL                     0
+                STORE_FAST               2 (sessions)
+
+ 462            LOAD_FAST                2 (sessions)
+                TO_BOOL
+                POP_JUMP_IF_TRUE        50 (to L3)
+
+ 463            LOAD_GLOBAL             12 (ctk)
+                LOAD_ATTR               14 (CTkLabel)
+                PUSH_NULL
+                LOAD_DEREF               0 (self)
+                LOAD_ATTR                0 (users_list)
+                LOAD_CONST               1 ('No active user sessions detected.')
+                LOAD_GLOBAL             16 (WIN11_SUBTEXT)
+                LOAD_CONST               2 (('text', 'text_color'))
+                CALL_KW                  3
+                LOAD_ATTR               19 (pack + NULL|self)
+                LOAD_CONST               3 (20)
+                LOAD_CONST               4 (('pady',))
+                CALL_KW                  1
+                POP_TOP
+
+ 464            RETURN_CONST             0 (None)
+
+ 466    L3:     LOAD_FAST                2 (sessions)
+                GET_ITER
+        L4:     EXTENDED_ARG             2
+                FOR_ITER               570 (to L17)
+                STORE_FAST               3 (sess)
+
+ 467            LOAD_FAST                3 (sess)
+                LOAD_CONST               5 ('username')
+                BINARY_SUBSCR
+                STORE_FAST               4 (uname)
+
+ 468            LOAD_FAST                3 (sess)
+                LOAD_CONST               6 ('session_id')
+                BINARY_SUBSCR
+                STORE_FAST               5 (sess_id)
+
+ 469            LOAD_FAST                3 (sess)
+                LOAD_CONST               7 ('state')
+                BINARY_SUBSCR
+                STORE_FAST               6 (state)
+
+ 470            LOAD_FAST                4 (uname)
+                LOAD_ATTR               21 (lower + NULL|self)
+                CALL                     0
+                LOAD_DEREF               0 (self)
+                LOAD_ATTR               22 (current_user)
+                COMPARE_OP              72 (==)
+                STORE_FAST               7 (is_self)
+
+ 472            LOAD_GLOBAL             25 (get_user_ms_email_and_pic + NULL)
+                LOAD_FAST                4 (uname)
+                CALL                     1
+                UNPACK_SEQUENCE          2
+                STORE_FAST_STORE_FAST  137 (email, pic_path)
+
+ 474            LOAD_GLOBAL             12 (ctk)
+                LOAD_ATTR               26 (CTkFrame)
+                PUSH_NULL
+                LOAD_DEREF               0 (self)
+                LOAD_ATTR                0 (users_list)
+                LOAD_CONST               8 ('#232323')
+                LOAD_CONST               9 (10)
+                LOAD_CONST              10 (1)
+                LOAD_CONST              11 ('#333333')
+                LOAD_CONST              12 (('fg_color', 'corner_radius', 'border_width', 'border_color'))
+                CALL_KW                  5
+                STORE_FAST              10 (card)
+
+ 475            LOAD_FAST               10 (card)
+                LOAD_ATTR               19 (pack + NULL|self)
+                LOAD_CONST              13 ('x')
+                LOAD_CONST              14 (6)
+                LOAD_CONST              14 (6)
+                LOAD_CONST              15 (('fill', 'pady', 'padx'))
+                CALL_KW                  3
+                POP_TOP
+
+ 477            LOAD_GLOBAL             29 (create_circular_avatar + NULL)
+                LOAD_FAST                9 (pic_path)
+                LOAD_CONST              16 ((48, 48))
+                LOAD_CONST              17 (('size',))
+                CALL_KW                  2
+                STORE_FAST              11 (avatar_img)
+
+ 478            LOAD_FAST               11 (avatar_img)
+                TO_BOOL
+                POP_JUMP_IF_FALSE       66 (to L5)
+
+ 479            LOAD_DEREF               0 (self)
+                LOAD_ATTR                6 (avatar_refs)
+                LOAD_ATTR               31 (append + NULL|self)
+                LOAD_FAST               11 (avatar_img)
+                CALL                     1
+                POP_TOP
+
+ 480            LOAD_GLOBAL             12 (ctk)
+                LOAD_ATTR               14 (CTkLabel)
+                PUSH_NULL
+                LOAD_FAST_LOAD_FAST    171 (card, avatar_img)
+                LOAD_CONST              18 ('')
+                LOAD_CONST              19 (('image', 'text'))
+                CALL_KW                  3
+                STORE_FAST              12 (pic_lbl)
+
+ 481            LOAD_FAST               12 (pic_lbl)
+                LOAD_ATTR               19 (pack + NULL|self)
+                LOAD_CONST              20 ('left')
+                LOAD_CONST              21 ((14, 12))
+                LOAD_CONST              22 (12)
+                LOAD_CONST              23 (('side', 'padx', 'pady'))
+                CALL_KW                  3
+                POP_TOP
+                JUMP_FORWARD            75 (to L8)
+
+ 483    L5:     LOAD_FAST                4 (uname)
+                TO_BOOL
+                POP_JUMP_IF_FALSE       19 (to L6)
+                LOAD_FAST                4 (uname)
+                LOAD_CONST               0 (None)
+                LOAD_CONST              24 (2)
+                BINARY_SLICE
+                LOAD_ATTR               33 (upper + NULL|self)
+                CALL                     0
+                JUMP_FORWARD             1 (to L7)
+        L6:     LOAD_CONST              25 ('U')
+        L7:     STORE_FAST              13 (initials)
+
+ 484            LOAD_GLOBAL             12 (ctk)
+                LOAD_ATTR               14 (CTkLabel)
+                PUSH_NULL
+
+ 485            LOAD_FAST_LOAD_FAST    173 (card, initials)
+                LOAD_CONST              26 (48)
+                LOAD_CONST              26 (48)
+                LOAD_CONST              27 (24)
+
+ 486            LOAD_GLOBAL             34 (WIN11_ACCENT)
+                LOAD_CONST              28 ('#FFFFFF')
+                LOAD_CONST              29 (('Segoe UI', 16, 'bold'))
+
+ 484            LOAD_CONST              30 (('text', 'width', 'height', 'corner_radius', 'fg_color', 'text_color', 'font'))
+                CALL_KW                  8
+                STORE_FAST              14 (badge)
+
+ 488            LOAD_FAST               14 (badge)
+                LOAD_ATTR               19 (pack + NULL|self)
+                LOAD_CONST              20 ('left')
+                LOAD_CONST              21 ((14, 12))
+                LOAD_CONST              22 (12)
+                LOAD_CONST              23 (('side', 'padx', 'pady'))
+                CALL_KW                  3
+                POP_TOP
+
+ 490    L8:     LOAD_GLOBAL             12 (ctk)
+                LOAD_ATTR               26 (CTkFrame)
+                PUSH_NULL
+                LOAD_FAST               10 (card)
+                LOAD_CONST              31 ('transparent')
+                LOAD_CONST              32 (('fg_color',))
+                CALL_KW                  2
+                STORE_FAST              15 (info_col)
+
+ 491            LOAD_FAST               15 (info_col)
+                LOAD_ATTR               19 (pack + NULL|self)
+                LOAD_CONST              20 ('left')
+                LOAD_CONST              33 ('both')
+                LOAD_CONST              34 (True)
+                LOAD_CONST               9 (10)
+                LOAD_CONST              35 (('side', 'fill', 'expand', 'pady'))
+                CALL_KW                  4
+                POP_TOP
+
+ 493            LOAD_FAST                7 (is_self)
+                TO_BOOL
+                POP_JUMP_IF_FALSE        5 (to L9)
+                LOAD_FAST                4 (uname)
+                FORMAT_SIMPLE
+                LOAD_CONST              36 ('  (Current User)')
+                BUILD_STRING             2
+                JUMP_FORWARD             1 (to L10)
+        L9:     LOAD_FAST                4 (uname)
+       L10:     STORE_FAST              16 (name_title)
+
+ 494            LOAD_GLOBAL             12 (ctk)
+                LOAD_ATTR               14 (CTkLabel)
+                PUSH_NULL
+                LOAD_FAST               15 (info_col)
+                LOAD_FAST               16 (name_title)
+                LOAD_CONST              37 (('Segoe UI', 15, 'bold'))
+                LOAD_GLOBAL             36 (WIN11_TEXT)
+                LOAD_CONST              38 ('w')
+                LOAD_CONST              39 (('text', 'font', 'text_color', 'anchor'))
+                CALL_KW                  5
+                LOAD_ATTR               19 (pack + NULL|self)
+                LOAD_CONST              38 ('w')
+                LOAD_CONST              40 (('anchor',))
+                CALL_KW                  1
+                POP_TOP
+
+ 496            LOAD_FAST                8 (email)
+                LOAD_CONST              41 ('N/A')
+                COMPARE_OP             119 (bool(!=))
+                POP_JUMP_IF_FALSE        2 (to L11)
+                LOAD_CONST              42 ('#4CC2FF')
+                JUMP_FORWARD             5 (to L12)
+       L11:     LOAD_GLOBAL             16 (WIN11_SUBTEXT)
+       L12:     STORE_FAST              17 (email_color)
+
+ 497            LOAD_GLOBAL             12 (ctk)
+                LOAD_ATTR               14 (CTkLabel)
+                PUSH_NULL
+                LOAD_FAST               15 (info_col)
+                LOAD_CONST              43 ('Microsoft Email: ')
+                LOAD_FAST                8 (email)
+                FORMAT_SIMPLE
+                BUILD_STRING             2
+                LOAD_CONST              44 (('Segoe UI', 12))
+                LOAD_FAST               17 (email_color)
+                LOAD_CONST              38 ('w')
+                LOAD_CONST              39 (('text', 'font', 'text_color', 'anchor'))
+                CALL_KW                  5
+                LOAD_ATTR               19 (pack + NULL|self)
+                LOAD_CONST              38 ('w')
+                LOAD_CONST              45 ((2, 0))
+                LOAD_CONST              46 (('anchor', 'pady'))
+                CALL_KW                  2
+                POP_TOP
+
+ 499            LOAD_CONST              47 ('Status: ')
+                LOAD_FAST                6 (state)
+                FORMAT_SIMPLE
+                BUILD_STRING             2
+                LOAD_FAST                5 (sess_id)
+                TO_BOOL
+                POP_JUMP_IF_FALSE        5 (to L13)
+                LOAD_CONST              48 ('  |  Session ID: ')
+                LOAD_FAST                5 (sess_id)
+                FORMAT_SIMPLE
+                BUILD_STRING             2
+                JUMP_FORWARD             1 (to L14)
+       L13:     LOAD_CONST              18 ('')
+       L14:     BINARY_OP                0 (+)
+                STORE_FAST              18 (sess_desc)
+
+ 500            LOAD_GLOBAL             12 (ctk)
+                LOAD_ATTR               14 (CTkLabel)
+                PUSH_NULL
+                LOAD_FAST               15 (info_col)
+                LOAD_FAST               18 (sess_desc)
+                LOAD_CONST              49 (('Segoe UI', 11))
+                LOAD_GLOBAL             16 (WIN11_SUBTEXT)
+                LOAD_CONST              38 ('w')
+                LOAD_CONST              39 (('text', 'font', 'text_color', 'anchor'))
+                CALL_KW                  5
+                LOAD_ATTR               19 (pack + NULL|self)
+                LOAD_CONST              38 ('w')
+                LOAD_CONST              50 ((1, 0))
+                LOAD_CONST              46 (('anchor', 'pady'))
+                CALL_KW                  2
+                POP_TOP
+
+ 502            LOAD_FAST                7 (is_self)
+                TO_BOOL
+                POP_JUMP_IF_FALSE       30 (to L15)
+
+ 503            LOAD_GLOBAL             12 (ctk)
+                LOAD_ATTR               38 (CTkButton)
+                PUSH_NULL
+
+ 504            LOAD_FAST               10 (card)
+                LOAD_CONST              51 ('End User')
+                LOAD_CONST              52 (96)
+                LOAD_CONST              53 (32)
+                LOAD_CONST              14 (6)
+
+ 505            LOAD_CONST              54 ('#3A3A3A')
+                LOAD_CONST              55 ('#777777')
+                LOAD_CONST              54 ('#3A3A3A')
+
+ 506            LOAD_CONST              56 ('disabled')
+                LOAD_CONST              57 (('Segoe UI', 12, 'bold'))
+
+ 503            LOAD_CONST              58 (('text', 'width', 'height', 'corner_radius', 'fg_color', 'text_color', 'hover_color', 'state', 'font'))
+                CALL_KW                 10
+                STORE_FAST              19 (end_btn)
+                JUMP_FORWARD            36 (to L16)
+
+ 509   L15:     LOAD_GLOBAL             12 (ctk)
+                LOAD_ATTR               38 (CTkButton)
+                PUSH_NULL
+
+ 510            LOAD_FAST               10 (card)
+                LOAD_CONST              51 ('End User')
+                LOAD_CONST              52 (96)
+                LOAD_CONST              53 (32)
+                LOAD_CONST              14 (6)
+
+ 511            LOAD_CONST              59 ('#C42B1C')
+                LOAD_CONST              60 ('#E03E2D')
+                LOAD_CONST              28 ('#FFFFFF')
+
+ 512            LOAD_CONST              57 (('Segoe UI', 12, 'bold'))
+
+ 513            LOAD_FAST_LOAD_FAST     69 (uname, sess_id)
+                BUILD_TUPLE              2
+                LOAD_FAST                0 (self)
+                BUILD_TUPLE              1
+                LOAD_CONST              61 (<code object <lambda> at 0x000001A6610EEE20, file "system_monitor.py", line 513>)
+                MAKE_FUNCTION
+                SET_FUNCTION_ATTRIBUTE   8 (closure)
+                SET_FUNCTION_ATTRIBUTE   1 (defaults)
+
+ 509            LOAD_CONST              62 (('text', 'width', 'height', 'corner_radius', 'fg_color', 'hover_color', 'text_color', 'font', 'command'))
+                CALL_KW                 10
+                STORE_FAST              19 (end_btn)
+
+ 515   L16:     LOAD_FAST               19 (end_btn)
+                LOAD_ATTR               19 (pack + NULL|self)
+                LOAD_CONST              63 ('right')
+                LOAD_CONST              64 (16)
+                LOAD_CONST              65 (('side', 'padx'))
+                CALL_KW                  2
+                POP_TOP
+                EXTENDED_ARG             2
+                JUMP_BACKWARD          573 (to L4)
+
+ 466   L17:     END_FOR
+                POP_TOP
+                RETURN_CONST             0 (None)
+
+Disassembly of <code object <lambda> at 0x000001A6610EEE20, file "system_monitor.py", line 513>:
+  --           COPY_FREE_VARS           1
+
+ 513           RESUME                   0
+               LOAD_DEREF               2 (self)
+               LOAD_ATTR                1 (end_user_session + NULL|self)
+               LOAD_FAST_LOAD_FAST      1 (u, sid)
+               CALL                     2
+               RETURN_VALUE
+
+Disassembly of <code object end_user_session at 0x000001A66123F5B0, file "system_monitor.py", line 517>:
+ 517            RESUME                   0
+
+ 518            LOAD_FAST                1 (username)
+                LOAD_ATTR                1 (lower + NULL|self)
+                CALL                     0
+                LOAD_FAST                0 (self)
+                LOAD_ATTR                2 (current_user)
+                COMPARE_OP              88 (bool(==))
+                POP_JUMP_IF_FALSE       24 (to L1)
+
+ 519            LOAD_GLOBAL              4 (messagebox)
+                LOAD_ATTR                6 (showwarning)
+                PUSH_NULL
+                LOAD_CONST               1 ('Action Blocked')
+                LOAD_CONST               2 ('You cannot end your own active user session.')
+                CALL                     2
+                POP_TOP
+
+ 520            RETURN_CONST             0 (None)
+
+ 522    L1:     LOAD_FAST                2 (session_id)
+                TO_BOOL
+                POP_JUMP_IF_TRUE        28 (to L2)
+
+ 523            LOAD_GLOBAL              4 (messagebox)
+                LOAD_ATTR                8 (showerror)
+                PUSH_NULL
+                LOAD_CONST               3 ('Error')
+                LOAD_CONST               4 ("Could not determine Windows Session ID for '")
+                LOAD_FAST                1 (username)
+                FORMAT_SIMPLE
+                LOAD_CONST               5 ("'.")
+                BUILD_STRING             3
+                CALL                     2
+                POP_TOP
+
+ 524            RETURN_CONST             0 (None)
+
+ 526    L2:     LOAD_GLOBAL              4 (messagebox)
+                LOAD_ATTR               10 (askyesno)
+                PUSH_NULL
+                LOAD_CONST               6 ('End User Session')
+                LOAD_CONST               7 ("Sign out user '")
+                LOAD_FAST                1 (username)
+                FORMAT_SIMPLE
+                LOAD_CONST               8 ("' (Session ")
+                LOAD_FAST                2 (session_id)
+                FORMAT_SIMPLE
+                LOAD_CONST               9 (')?\nAny unsaved work in their session will be closed.')
+                BUILD_STRING             5
+                CALL                     2
+                TO_BOOL
+                POP_JUMP_IF_FALSE       63 (to L5)
+
+ 527            NOP
+
+ 528    L3:     LOAD_GLOBAL             12 (subprocess)
+                LOAD_ATTR               14 (run)
+                PUSH_NULL
+                LOAD_CONST              10 ('logoff')
+                LOAD_GLOBAL             17 (str + NULL)
+                LOAD_FAST                2 (session_id)
+                CALL                     1
+                BUILD_LIST               2
+                LOAD_CONST              11 (True)
+                LOAD_CONST              12 (134217728)
+                LOAD_CONST              13 (('check', 'creationflags'))
+                CALL_KW                  3
+                POP_TOP
+
+ 529            LOAD_FAST                0 (self)
+                LOAD_ATTR               19 (after + NULL|self)
+                LOAD_CONST              14 (600)
+                LOAD_FAST                0 (self)
+                LOAD_ATTR               20 (update_users)
+                CALL                     2
+                POP_TOP
+        L4:     RETURN_CONST             0 (None)
+
+ 526    L5:     RETURN_CONST             0 (None)
+
+  --    L6:     PUSH_EXC_INFO
+
+ 530            LOAD_GLOBAL             22 (Exception)
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE       39 (to L10)
+                STORE_FAST               3 (e)
+
+ 531    L7:     LOAD_GLOBAL              4 (messagebox)
+                LOAD_ATTR                8 (showerror)
+                PUSH_NULL
+                LOAD_CONST              15 ('Access Denied')
+                LOAD_CONST              16 ("Could not sign out '")
+                LOAD_FAST                1 (username)
+                FORMAT_SIMPLE
+                LOAD_CONST              17 ("':\n")
+                LOAD_FAST                3 (e)
+                FORMAT_SIMPLE
+                BUILD_STRING             4
+                CALL                     2
+                POP_TOP
+        L8:     POP_EXCEPT
+                LOAD_CONST               0 (None)
+                STORE_FAST               3 (e)
+                DELETE_FAST              3 (e)
+                RETURN_CONST             0 (None)
+
+  --    L9:     LOAD_CONST               0 (None)
+                STORE_FAST               3 (e)
+                DELETE_FAST              3 (e)
+                RERAISE                  1
+
+ 530   L10:     RERAISE                  0
+
+  --   L11:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+ExceptionTable:
+  L3 to L4 -> L6 [0]
+  L6 to L7 -> L11 [1] lasti
+  L7 to L8 -> L9 [1] lasti
+  L9 to L11 -> L11 [1] lasti
+
+Disassembly of <code object refresh_temperatures at 0x000001A661202620, file "system_monitor.py", line 533>:
+533           RESUME                   0
+
+534           LOAD_FAST                0 (self)
+              LOAD_ATTR                0 (temp_container)
+              LOAD_ATTR                3 (winfo_children + NULL|self)
+              CALL                     0
+              GET_ITER
+      L1:     FOR_ITER                19 (to L2)
+              STORE_FAST               1 (w)
+
+535           LOAD_FAST                1 (w)
+              LOAD_ATTR                5 (destroy + NULL|self)
+              CALL                     0
+              POP_TOP
+              JUMP_BACKWARD           21 (to L1)
+
+534   L2:     END_FOR
+              POP_TOP
+
+536           LOAD_GLOBAL              7 (get_temperatures + NULL)
+              CALL                     0
+              GET_ITER
+      L3:     FOR_ITER               126 (to L4)
+              UNPACK_SEQUENCE          2
+              STORE_FAST_STORE_FAST   35 (sensor, val)
+
+537           LOAD_GLOBAL              8 (ctk)
+              LOAD_ATTR               10 (CTkFrame)
+              PUSH_NULL
+              LOAD_FAST                0 (self)
+              LOAD_ATTR                0 (temp_container)
+              LOAD_CONST               1 ('transparent')
+              LOAD_CONST               2 (('fg_color',))
+              CALL_KW                  2
+              STORE_FAST               4 (row)
+
+538           LOAD_FAST                4 (row)
+              LOAD_ATTR               13 (pack + NULL|self)
+              LOAD_CONST               3 ('x')
+              LOAD_CONST               4 (3)
+              LOAD_CONST               5 (('fill', 'pady'))
+              CALL_KW                  2
+              POP_TOP
+
+539           LOAD_GLOBAL              8 (ctk)
+              LOAD_ATTR               14 (CTkLabel)
+              PUSH_NULL
+              LOAD_FAST_LOAD_FAST     66 (row, sensor)
+              LOAD_CONST               6 (('Segoe UI', 13))
+              LOAD_GLOBAL             16 (WIN11_SUBTEXT)
+              LOAD_CONST               7 (('text', 'font', 'text_color'))
+              CALL_KW                  4
+              LOAD_ATTR               13 (pack + NULL|self)
+              LOAD_CONST               8 ('left')
+              LOAD_CONST               9 (('side',))
+              CALL_KW                  1
+              POP_TOP
+
+540           LOAD_GLOBAL              8 (ctk)
+              LOAD_ATTR               14 (CTkLabel)
+              PUSH_NULL
+              LOAD_FAST_LOAD_FAST     67 (row, val)
+              LOAD_CONST              10 (('Segoe UI', 13, 'bold'))
+              LOAD_CONST              11 ('#4CC2FF')
+              LOAD_CONST               7 (('text', 'font', 'text_color'))
+              CALL_KW                  4
+              LOAD_ATTR               13 (pack + NULL|self)
+              LOAD_CONST              12 ('right')
+              LOAD_CONST               9 (('side',))
+              CALL_KW                  1
+              POP_TOP
+              JUMP_BACKWARD          128 (to L3)
+
+536   L4:     END_FOR
+              POP_TOP
+              RETURN_CONST             0 (None)
+
+Disassembly of <code object update_live_metrics at 0x000001A660DE3A40, file "system_monitor.py", line 542>:
+542           RESUME                   0
+
+543           LOAD_GLOBAL              0 (psutil)
+              LOAD_ATTR                2 (cpu_percent)
+              PUSH_NULL
+              CALL                     0
+              STORE_FAST               1 (cpu)
+
+544           LOAD_GLOBAL              0 (psutil)
+              LOAD_ATTR                4 (virtual_memory)
+              PUSH_NULL
+              CALL                     0
+              STORE_FAST               2 (ram)
+
+545           LOAD_GLOBAL              0 (psutil)
+              LOAD_ATTR                6 (disk_usage)
+              PUSH_NULL
+              LOAD_CONST               1 ('C:/')
+              CALL                     1
+              STORE_FAST               3 (disk)
+
+547           LOAD_GLOBAL              8 (time)
+              LOAD_ATTR                8 (time)
+              PUSH_NULL
+              CALL                     0
+              STORE_FAST               4 (now)
+
+548           LOAD_GLOBAL              0 (psutil)
+              LOAD_ATTR               10 (net_io_counters)
+              PUSH_NULL
+              CALL                     0
+              STORE_FAST               5 (net)
+
+549           LOAD_GLOBAL             13 (max + NULL)
+              LOAD_FAST_LOAD_FAST     64 (now, self)
+              LOAD_ATTR               14 (last_net_time)
+              BINARY_OP               10 (-)
+              LOAD_CONST               2 (0.1)
+              CALL                     2
+              STORE_FAST               6 (dt)
+
+550           LOAD_FAST                5 (net)
+              LOAD_ATTR               16 (bytes_recv)
+              LOAD_FAST                0 (self)
+              LOAD_ATTR               18 (last_net)
+              LOAD_ATTR               16 (bytes_recv)
+              BINARY_OP               10 (-)
+              LOAD_CONST               3 (1024)
+              BINARY_OP               11 (/)
+              LOAD_FAST                6 (dt)
+              BINARY_OP               11 (/)
+              STORE_FAST               7 (down_kbps)
+
+551           LOAD_FAST                5 (net)
+              LOAD_ATTR               20 (bytes_sent)
+              LOAD_FAST                0 (self)
+              LOAD_ATTR               18 (last_net)
+              LOAD_ATTR               20 (bytes_sent)
+              BINARY_OP               10 (-)
+              LOAD_CONST               3 (1024)
+              BINARY_OP               11 (/)
+              LOAD_FAST                6 (dt)
+              BINARY_OP               11 (/)
+              STORE_FAST               8 (up_kbps)
+
+552           LOAD_FAST_LOAD_FAST     84 (net, now)
+              SWAP                     2
+              LOAD_FAST                0 (self)
+              STORE_ATTR               9 (last_net)
+              LOAD_FAST                0 (self)
+              STORE_ATTR               7 (last_net_time)
+
+554           LOAD_FAST                0 (self)
+              LOAD_ATTR               22 (cpu_val_lbl)
+              LOAD_ATTR               25 (configure + NULL|self)
+              LOAD_FAST                1 (cpu)
+              LOAD_CONST               4 ('.1f')
+              FORMAT_WITH_SPEC
+              LOAD_CONST               5 ('%')
+              BUILD_STRING             2
+              LOAD_CONST               6 (('text',))
+              CALL_KW                  1
+              POP_TOP
+
+555           LOAD_FAST                0 (self)
+              LOAD_ATTR               26 (cpu_bar)
+              LOAD_ATTR               29 (set + NULL|self)
+              LOAD_FAST                1 (cpu)
+              LOAD_CONST               7 (100)
+              BINARY_OP               11 (/)
+              CALL                     1
+              POP_TOP
+
+557           LOAD_FAST                2 (ram)
+              LOAD_ATTR               30 (used)
+              LOAD_CONST               8 (1073741824)
+              BINARY_OP               11 (/)
+              STORE_FAST               9 (used_gb)
+
+558           LOAD_FAST                2 (ram)
+              LOAD_ATTR               32 (total)
+              LOAD_CONST               8 (1073741824)
+              BINARY_OP               11 (/)
+              STORE_FAST              10 (tot_gb)
+
+559           LOAD_FAST                0 (self)
+              LOAD_ATTR               34 (ram_val_lbl)
+              LOAD_ATTR               25 (configure + NULL|self)
+              LOAD_FAST                2 (ram)
+              LOAD_ATTR               36 (percent)
+              LOAD_CONST               9 ('.0f')
+              FORMAT_WITH_SPEC
+              LOAD_CONST              10 ('% (')
+              LOAD_FAST                9 (used_gb)
+              LOAD_CONST               4 ('.1f')
+              FORMAT_WITH_SPEC
+              LOAD_CONST              11 ('/')
+              LOAD_FAST               10 (tot_gb)
+              LOAD_CONST               4 ('.1f')
+              FORMAT_WITH_SPEC
+              LOAD_CONST              12 (' GB)')
+              BUILD_STRING             6
+              LOAD_CONST               6 (('text',))
+              CALL_KW                  1
+              POP_TOP
+
+560           LOAD_FAST                0 (self)
+              LOAD_ATTR               38 (ram_bar)
+              LOAD_ATTR               29 (set + NULL|self)
+              LOAD_FAST                2 (ram)
+              LOAD_ATTR               36 (percent)
+              LOAD_CONST               7 (100)
+              BINARY_OP               11 (/)
+              CALL                     1
+              POP_TOP
+
+562           LOAD_FAST                0 (self)
+              LOAD_ATTR               40 (disk_val_lbl)
+              LOAD_ATTR               25 (configure + NULL|self)
+              LOAD_FAST                3 (disk)
+              LOAD_ATTR               36 (percent)
+              LOAD_CONST               9 ('.0f')
+              FORMAT_WITH_SPEC
+              LOAD_CONST              13 ('% Used')
+              BUILD_STRING             2
+              LOAD_CONST               6 (('text',))
+              CALL_KW                  1
+              POP_TOP
+
+563           LOAD_FAST                0 (self)
+              LOAD_ATTR               42 (disk_bar)
+              LOAD_ATTR               29 (set + NULL|self)
+              LOAD_FAST                3 (disk)
+              LOAD_ATTR               36 (percent)
+              LOAD_CONST               7 (100)
+              BINARY_OP               11 (/)
+              CALL                     1
+              POP_TOP
+
+565           LOAD_FAST                0 (self)
+              LOAD_ATTR               44 (net_val_lbl)
+              LOAD_ATTR               25 (configure + NULL|self)
+              LOAD_CONST              14 ('↓ ')
+              LOAD_FAST                7 (down_kbps)
+              LOAD_CONST               9 ('.0f')
+              FORMAT_WITH_SPEC
+              LOAD_CONST              15 (' KB/s  ↑ ')
+              LOAD_FAST                8 (up_kbps)
+              LOAD_CONST               9 ('.0f')
+              FORMAT_WITH_SPEC
+              LOAD_CONST              16 (' KB/s')
+              BUILD_STRING             5
+              LOAD_CONST               6 (('text',))
+              CALL_KW                  1
+              POP_TOP
+
+566           LOAD_FAST                0 (self)
+              LOAD_ATTR               46 (net_bar)
+              LOAD_ATTR               29 (set + NULL|self)
+              LOAD_GLOBAL             49 (min + NULL)
+              LOAD_FAST_LOAD_FAST    120 (down_kbps, up_kbps)
+              BINARY_OP                0 (+)
+              LOAD_CONST              17 (5000)
+              BINARY_OP               11 (/)
+              LOAD_CONST              18 (1.0)
+              CALL                     2
+              CALL                     1
+              POP_TOP
+
+568           LOAD_FAST                0 (self)
+              LOAD_ATTR               51 (after + NULL|self)
+              LOAD_CONST              19 (1000)
+              LOAD_FAST                0 (self)
+              LOAD_ATTR               52 (update_live_metrics)
+              CALL                     2
+              POP_TOP
+              RETURN_CONST             0 (None)
+
+Disassembly of <code object update_processes at 0x000001A661240880, file "system_monitor.py", line 570>:
+  --            MAKE_CELL                0 (self)
+
+ 570            RESUME                   0
+
+ 571            LOAD_DEREF               0 (self)
+                LOAD_ATTR                0 (proc_list)
+                LOAD_ATTR                3 (winfo_children + NULL|self)
+                CALL                     0
+                GET_ITER
+        L1:     FOR_ITER                19 (to L2)
+                STORE_FAST               1 (widget)
+
+ 572            LOAD_FAST                1 (widget)
+                LOAD_ATTR                5 (destroy + NULL|self)
+                CALL                     0
+                POP_TOP
+                JUMP_BACKWARD           21 (to L1)
+
+ 571    L2:     END_FOR
+                POP_TOP
+
+ 574            LOAD_DEREF               0 (self)
+                LOAD_ATTR                6 (search_var)
+                LOAD_ATTR                9 (get + NULL|self)
+                CALL                     0
+                LOAD_ATTR               11 (lower + NULL|self)
+                CALL                     0
+                LOAD_ATTR               13 (strip + NULL|self)
+                CALL                     0
+                STORE_FAST               2 (query)
+
+ 575            BUILD_LIST               0
+                STORE_FAST               3 (processes)
+
+ 576            LOAD_GLOBAL             14 (psutil)
+                LOAD_ATTR               16 (process_iter)
+                PUSH_NULL
+                BUILD_LIST               0
+                LOAD_CONST               1 (('pid', 'name', 'memory_info'))
+                LIST_EXTEND              1
+                CALL                     1
+                GET_ITER
+        L3:     FOR_ITER               155 (to L11)
+                STORE_FAST               4 (proc)
+
+ 577            NOP
+
+ 578    L4:     LOAD_FAST                4 (proc)
+                LOAD_ATTR               18 (info)
+                LOAD_CONST               2 ('pid')
+                BINARY_SUBSCR
+                STORE_FAST               5 (pid)
+
+ 579            LOAD_FAST                4 (proc)
+                LOAD_ATTR               18 (info)
+                LOAD_CONST               3 ('name')
+                BINARY_SUBSCR
+                COPY                     1
+                TO_BOOL
+                POP_JUMP_IF_TRUE         2 (to L5)
+                POP_TOP
+                LOAD_CONST               4 ('Unknown')
+        L5:     STORE_FAST               6 (name)
+
+ 580            LOAD_FAST                4 (proc)
+                LOAD_ATTR               18 (info)
+                LOAD_CONST               5 ('memory_info')
+                BINARY_SUBSCR
+                TO_BOOL
+                POP_JUMP_IF_FALSE       28 (to L6)
+                LOAD_FAST                4 (proc)
+                LOAD_ATTR               18 (info)
+                LOAD_CONST               5 ('memory_info')
+                BINARY_SUBSCR
+                LOAD_ATTR               20 (rss)
+                LOAD_CONST               6 (1048576)
+                BINARY_OP               11 (/)
+                JUMP_FORWARD             1 (to L7)
+        L6:     LOAD_CONST               7 (0.0)
+        L7:     STORE_FAST               7 (mem_mb)
+
+ 581            LOAD_FAST                2 (query)
+                TO_BOOL
+                POP_JUMP_IF_FALSE       34 (to L8)
+                LOAD_FAST_LOAD_FAST     38 (query, name)
+                LOAD_ATTR               11 (lower + NULL|self)
+                CALL                     0
+                CONTAINS_OP              0
+                POP_JUMP_IF_TRUE        15 (to L8)
+                LOAD_FAST                2 (query)
+                LOAD_GLOBAL             23 (str + NULL)
+                LOAD_FAST                5 (pid)
+                CALL                     1
+                CONTAINS_OP              0
+                POP_JUMP_IF_FALSE       21 (to L10)
+
+ 582    L8:     LOAD_FAST                3 (processes)
+                LOAD_ATTR               25 (append + NULL|self)
+                LOAD_FAST_LOAD_FAST     86 (pid, name)
+                LOAD_FAST                7 (mem_mb)
+                BUILD_TUPLE              3
+                CALL                     1
+                POP_TOP
+        L9:     JUMP_BACKWARD          155 (to L3)
+
+ 581   L10:     JUMP_BACKWARD          157 (to L3)
+
+ 576   L11:     END_FOR
+                POP_TOP
+
+ 586            LOAD_FAST                3 (processes)
+                LOAD_ATTR               31 (sort + NULL|self)
+                LOAD_CONST               8 (<code object <lambda> at 0x000001A6611226B0, file "system_monitor.py", line 586>)
+                MAKE_FUNCTION
+                LOAD_CONST               9 (True)
+                LOAD_CONST              10 (('key', 'reverse'))
+                CALL_KW                  2
+                POP_TOP
+
+ 588            LOAD_FAST                3 (processes)
+                LOAD_CONST               0 (None)
+                LOAD_CONST              11 (45)
+                BINARY_SLICE
+                GET_ITER
+       L12:     FOR_ITER               163 (to L13)
+                UNPACK_SEQUENCE          3
+                STORE_FAST_STORE_FAST   86 (pid, name)
+                STORE_FAST               8 (mem)
+
+ 589            LOAD_GLOBAL             32 (ctk)
+                LOAD_ATTR               34 (CTkFrame)
+                PUSH_NULL
+                LOAD_DEREF               0 (self)
+                LOAD_ATTR                0 (proc_list)
+                LOAD_CONST              12 ('#232323')
+                LOAD_CONST              13 (8)
+                LOAD_CONST              14 (('fg_color', 'corner_radius'))
+                CALL_KW                  3
+                STORE_FAST               9 (row)
+
+ 590            LOAD_FAST                9 (row)
+                LOAD_ATTR               37 (pack + NULL|self)
+                LOAD_CONST              15 ('x')
+                LOAD_CONST              16 (3)
+                LOAD_CONST              17 (4)
+                LOAD_CONST              18 (('fill', 'pady', 'padx'))
+                CALL_KW                  3
+                POP_TOP
+
+ 592            LOAD_FAST                6 (name)
+                LOAD_CONST               0 (None)
+                LOAD_CONST              19 (30)
+                BINARY_SLICE
+                LOAD_CONST              20 ('<32')
+                FORMAT_WITH_SPEC
+                LOAD_CONST              21 (' | PID: ')
+                LOAD_FAST                5 (pid)
+                LOAD_CONST              22 ('<7')
+                FORMAT_WITH_SPEC
+                LOAD_CONST              23 (' | RAM: ')
+                LOAD_FAST                8 (mem)
+                LOAD_CONST              24 ('>7.1f')
+                FORMAT_WITH_SPEC
+                LOAD_CONST              25 (' MB')
+                BUILD_STRING             6
+                STORE_FAST              10 (info_text)
+
+ 593            LOAD_GLOBAL             32 (ctk)
+                LOAD_ATTR               38 (CTkLabel)
+                PUSH_NULL
+                LOAD_FAST_LOAD_FAST    154 (row, info_text)
+                LOAD_CONST              26 (('Consolas', 12))
+                LOAD_GLOBAL             40 (WIN11_TEXT)
+                LOAD_CONST              27 (('text', 'font', 'text_color'))
+                CALL_KW                  4
+                LOAD_ATTR               37 (pack + NULL|self)
+                LOAD_CONST              28 ('left')
+                LOAD_CONST              29 (12)
+                LOAD_CONST              30 (6)
+                LOAD_CONST              31 (('side', 'padx', 'pady'))
+                CALL_KW                  3
+                POP_TOP
+
+ 595            LOAD_GLOBAL             32 (ctk)
+                LOAD_ATTR               42 (CTkButton)
+                PUSH_NULL
+
+ 596            LOAD_FAST                9 (row)
+                LOAD_CONST              32 ('End Task')
+                LOAD_CONST              33 (80)
+                LOAD_CONST              34 (26)
+                LOAD_CONST              30 (6)
+
+ 597            LOAD_CONST              35 ('#C42B1C')
+                LOAD_CONST              36 ('#E03E2D')
+                LOAD_CONST              37 (('Segoe UI', 12, 'bold'))
+
+ 598            LOAD_FAST_LOAD_FAST     86 (pid, name)
+                BUILD_TUPLE              2
+                LOAD_FAST                0 (self)
+                BUILD_TUPLE              1
+                LOAD_CONST              38 (<code object <lambda> at 0x000001A6610EED30, file "system_monitor.py", line 598>)
+                MAKE_FUNCTION
+                SET_FUNCTION_ATTRIBUTE   8 (closure)
+                SET_FUNCTION_ATTRIBUTE   1 (defaults)
+
+ 595            LOAD_CONST              39 (('text', 'width', 'height', 'corner_radius', 'fg_color', 'hover_color', 'font', 'command'))
+                CALL_KW                  9
+
+ 599            LOAD_ATTR               37 (pack + NULL|self)
+                LOAD_CONST              40 ('right')
+                LOAD_CONST              13 (8)
+                LOAD_CONST              41 (5)
+                LOAD_CONST              31 (('side', 'padx', 'pady'))
+                CALL_KW                  3
+                POP_TOP
+                JUMP_BACKWARD          165 (to L12)
+
+ 588   L13:     END_FOR
+                POP_TOP
+                RETURN_CONST             0 (None)
+
+  --   L14:     PUSH_EXC_INFO
+
+ 583            LOAD_GLOBAL             14 (psutil)
+                LOAD_ATTR               26 (NoSuchProcess)
+                LOAD_GLOBAL             14 (psutil)
+                LOAD_ATTR               28 (AccessDenied)
+                BUILD_TUPLE              2
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE        5 (to L16)
+                POP_TOP
+
+ 584   L15:     POP_EXCEPT
+                EXTENDED_ARG             1
+                JUMP_BACKWARD          389 (to L3)
+
+ 583   L16:     RERAISE                  0
+
+  --   L17:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+ExceptionTable:
+  L4 to L9 -> L14 [1]
+  L14 to L15 -> L17 [2] lasti
+  L16 to L17 -> L17 [2] lasti
+
+Disassembly of <code object <lambda> at 0x000001A6611226B0, file "system_monitor.py", line 586>:
+586           RESUME                   0
+              LOAD_FAST                0 (x)
+              LOAD_CONST               1 (2)
+              BINARY_SUBSCR
+              RETURN_VALUE
+
+Disassembly of <code object <lambda> at 0x000001A6610EED30, file "system_monitor.py", line 598>:
+  --           COPY_FREE_VARS           1
+
+ 598           RESUME                   0
+               LOAD_DEREF               2 (self)
+               LOAD_ATTR                1 (kill_process + NULL|self)
+               LOAD_FAST_LOAD_FAST      1 (p, n)
+               CALL                     2
+               RETURN_VALUE
+
+Disassembly of <code object kill_process at 0x000001A661215420, file "system_monitor.py", line 601>:
+ 601           RESUME                   0
+
+ 602           LOAD_GLOBAL              0 (messagebox)
+               LOAD_ATTR                2 (askyesno)
+               PUSH_NULL
+               LOAD_CONST               1 ('End Task')
+               LOAD_CONST               2 ("Terminate '")
+               LOAD_FAST                2 (name)
+               FORMAT_SIMPLE
+               LOAD_CONST               3 ("' (PID: ")
+               LOAD_FAST                1 (pid)
+               FORMAT_SIMPLE
+               LOAD_CONST               4 (')?')
+               BUILD_STRING             5
+               CALL                     2
+               TO_BOOL
+               POP_JUMP_IF_FALSE       66 (to L3)
+
+ 603           NOP
+
+ 604   L1:     LOAD_GLOBAL              4 (psutil)
+               LOAD_ATTR                6 (Process)
+               PUSH_NULL
+               LOAD_FAST                1 (pid)
+               CALL                     1
+               LOAD_ATTR                9 (kill + NULL|self)
+               CALL                     0
+               POP_TOP
+
+ 605           LOAD_FAST                0 (self)
+               LOAD_ATTR               11 (after + NULL|self)
+               LOAD_CONST               5 (250)
+               LOAD_FAST                0 (self)
+               LOAD_ATTR               12 (update_processes)
+               CALL                     2
+               POP_TOP
+       L2:     RETURN_CONST             0 (None)
+
+ 602   L3:     RETURN_CONST             0 (None)
+
+  --   L4:     PUSH_EXC_INFO
+
+ 606           LOAD_GLOBAL             14 (Exception)
+               CHECK_EXC_MATCH
+               POP_JUMP_IF_FALSE       82 (to L8)
+               POP_TOP
+
+ 607           LOAD_GLOBAL             17 (force_kill_pid + NULL)
+               LOAD_FAST                1 (pid)
+               CALL                     1
+               UNPACK_SEQUENCE          2
+               STORE_FAST_STORE_FAST   52 (ok, msg)
+
+ 608           LOAD_FAST                3 (ok)
+               TO_BOOL
+               POP_JUMP_IF_FALSE       30 (to L6)
+
+ 609           LOAD_FAST                0 (self)
+               LOAD_ATTR               11 (after + NULL|self)
+               LOAD_CONST               5 (250)
+               LOAD_FAST                0 (self)
+               LOAD_ATTR               12 (update_processes)
+               CALL                     2
+               POP_TOP
+       L5:     POP_EXCEPT
+               RETURN_CONST             0 (None)
+
+ 611   L6:     LOAD_GLOBAL              0 (messagebox)
+               LOAD_ATTR               18 (showerror)
+               PUSH_NULL
+               LOAD_CONST               6 ('Access Denied')
+               LOAD_CONST               7 ("Could not end '")
+               LOAD_FAST                2 (name)
+               FORMAT_SIMPLE
+               LOAD_CONST               8 ("'.\n")
+               LOAD_FAST                4 (msg)
+               FORMAT_SIMPLE
+               BUILD_STRING             4
+               CALL                     2
+               POP_TOP
+       L7:     POP_EXCEPT
+               RETURN_CONST             0 (None)
+
+ 606   L8:     RERAISE                  0
+
+  --   L9:     COPY                     3
+               POP_EXCEPT
+               RERAISE                  1
+ExceptionTable:
+  L1 to L2 -> L4 [0]
+  L4 to L5 -> L9 [1] lasti
+  L6 to L7 -> L9 [1] lasti
+  L8 to L9 -> L9 [1] lasti
