@@ -1,6 +1,5 @@
-##  --------------------
-##  System Info 11 🛠️
-##  --------------------
+
+### System Info 11 🛠️
 
 Task Manager, but better.
 
